@@ -48073,9 +48073,9 @@
       ruby: <ruby>気<rt>き</rt></ruby>をつけて<ruby>帰<rt>かえ</rt></ruby>ってください。
     1:
       english: I like this bag.
-      hiragana: この かばんが きに はいりました。
+      hiragana: この かばんが きに いりました。
       kanji: この鞄が気に入りました。
-      ruby: この<ruby>鞄<rt>かばん</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。
+      ruby: この<ruby>鞄<rt>かばん</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。
     2:
       english: I noticed that my wallet was gone.
       hiragana: さいふが ない ことに きが つきました。
@@ -48112,9 +48112,9 @@
   samples:
     0:
       english: We wonder if the customer will like this design.
-      hiragana: おきゃくさんが この デザインを きに はいるか どうか しんぱいです。
+      hiragana: おきゃくさんが この デザインを きに いるか どうか しんぱいです。
       kanji: お客さんがこのデザインを気に入るかどうか心配です。
-      ruby: お<ruby>客<rt>きゃく</rt></ruby>さんがこのデザインを<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るかどうか<ruby>心配<rt>しんぱい</rt></ruby>です。
+      ruby: お<ruby>客<rt>きゃく</rt></ruby>さんがこのデザインを<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>るかどうか<ruby>心配<rt>しんぱい</rt></ruby>です。
     1:
       english: He likes the new car.
       hiragana: かれはあたらしいくるまをきにいっている。
@@ -48122,9 +48122,9 @@
       ruby: <ruby>彼<rt>かれ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>っている。
     2:
       english: I like this store.
-      hiragana: この みせが きに はいりました。
+      hiragana: この みせが きに いりました。
       kanji: この店が気に入りました。
-      ruby: この<ruby>店<rt>みせ</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。
+      ruby: この<ruby>店<rt>みせ</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。
   simple_meaning:
     0: To like
     1: To be pleased with
@@ -258634,9 +258634,9 @@
       ruby: この<ruby>着物<rt>きもの</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>はきれいだ。
     2:
       english: I like the pattern on this plate.
-      hiragana: この さらの がらが きに はいった。
+      hiragana: この さらの がらが きに いった。
       kanji: この皿の柄が気に入った。
-      ruby: この<ruby>皿<rt>さら</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>った。
+      ruby: この<ruby>皿<rt>さら</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>った。
   simple_meaning:
     0: Pattern
     1: Design

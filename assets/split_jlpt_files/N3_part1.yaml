@@ -5523,9 +5523,9 @@
   samples:
     0:
       english: We wonder if the customer will like this design.
-      hiragana: おきゃくさんが この デザインを きに はいるか どうか しんぱいです。
+      hiragana: おきゃくさんが この デザインを きに いるか どうか しんぱいです。
       kanji: お客さんがこのデザインを気に入るかどうか心配です。
-      ruby: お<ruby>客<rt>きゃく</rt></ruby>さんがこのデザインを<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るかどうか<ruby>心配<rt>しんぱい</rt></ruby>です。
+      ruby: お<ruby>客<rt>きゃく</rt></ruby>さんがこのデザインを<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>るかどうか<ruby>心配<rt>しんぱい</rt></ruby>です。
     1:
       english: He likes the new car.
       hiragana: かれはあたらしいくるまをきにいっている。
@@ -5533,9 +5533,9 @@
       ruby: <ruby>彼<rt>かれ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>っている。
     2:
       english: I like this store.
-      hiragana: この みせが きに はいりました。
+      hiragana: この みせが きに いりました。
       kanji: この店が気に入りました。
-      ruby: この<ruby>店<rt>みせ</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。
+      ruby: この<ruby>店<rt>みせ</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。
   simple_meaning:
     0: To like
     1: To be pleased with

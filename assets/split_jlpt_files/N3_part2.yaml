@@ -2809,9 +2809,9 @@
       ruby: この<ruby>着物<rt>きもの</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>はきれいだ。
     2:
       english: I like the pattern on this plate.
-      hiragana: この さらの がらが きに はいった。
+      hiragana: この さらの がらが きに いった。
       kanji: この皿の柄が気に入った。
-      ruby: この<ruby>皿<rt>さら</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>はい</rt></ruby>った。
+      ruby: この<ruby>皿<rt>さら</rt></ruby>の<ruby>柄<rt>がら</rt></ruby>が<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>った。
   simple_meaning:
     0: Pattern
     1: Design
