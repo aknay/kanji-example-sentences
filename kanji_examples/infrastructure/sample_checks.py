@@ -1,12 +1,25 @@
-import re
+"""Checks and fixes that read (and some write) the samples of a YAML data file."""
 from pathlib import Path
 from typing import Callable
 
 import yaml
 
-from check_empty_ruby_tags import RubyTagCheckResult
+from kanji_examples.domain.ruby import EMPTY_RUBY_RT_TAG
+from kanji_examples.domain.sample import RubyTagCheckResult
 
-EMPTY_RUBY_RT_TAG = "<ruby><rt></rt></ruby>"
+
+def check_empty_ruby_tag(path: Path) -> list[RubyTagCheckResult]:
+    """Samples that have no ruby field at all."""
+    results = list()
+    with open(path, "r") as file:
+        kanjiInfo = yaml.safe_load(file)
+        for k, v in kanjiInfo.items():
+            if "samples" in v and v['samples'] is not None:
+                for index, sample in v["samples"].items():
+                    if sample is not None and "ruby" not in sample:
+                        results.append(RubyTagCheckResult(kanji_word_seq_number=k, sample_location=index))
+
+        return results
 
 
 def has_empty_ruby_rt_tag(path: Path) -> list[RubyTagCheckResult]:
@@ -112,23 +125,3 @@ def has_this_issue(path: Path, callable: Callable[[dict], bool]) -> list[RubyTag
                             results.append(result)
 
     return results
-
-def is_valid_ruby(ruby_text):
-    # Regular expression to match individual ruby-rt pairs
-    ruby_tag_pattern = r'<ruby>.*?<rt>.*?</rt>.*?</ruby>'
-
-    # Check if all ruby tags have a corresponding rt tag in the correct order
-    matches = re.findall(ruby_tag_pattern, ruby_text)
-
-    # Check if every <ruby> has a corresponding <rt> inside
-    if matches:
-        # Ensure there is no unmatched <ruby> or <rt> left
-        ruby_open = ruby_text.count('<ruby>')
-        ruby_close = ruby_text.count('</ruby>')
-        rt_open = ruby_text.count('<rt>')
-        rt_close = ruby_text.count('</rt>')
-
-        # Both ruby and rt counts should match in terms of open/close tags
-        if ruby_open == ruby_close and rt_open == rt_close and ruby_open == rt_open:
-            return True
-    return False

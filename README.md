@@ -35,7 +35,7 @@ simple_meaning:
   2: sheet (of paper)
 ```
 
-3. The `check_empty_ruby_tags.py` script will check and add necessary ruby tags to the existing `kanji_example_sentences.yml`. The result can be seen below for the key `1311530`.
+3. The `python -m kanji_examples.application.fill_missing_ruby` job will check and add necessary ruby tags to the existing `kanji_example_sentences.yml`. The result can be seen below for the key `1311530`.
 ```
 '1311530':
   kanji: 紙

@@ -1,3 +1,5 @@
+fugashi[unidic-lite]
+jaconv
 pyrigana
 pytest
 pyyaml

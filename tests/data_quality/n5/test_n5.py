@@ -4,9 +4,10 @@ from pathlib import Path
 import pytest
 import yaml
 
-from assets.get_example_sentences_file_path import get_n5_part_file_path
-from tests.helpers import check_missing_ruby_based_on_kanji
-from utils.utils import has_empty_ruby_rt_tag, is_valid_ruby
+from kanji_examples.infrastructure.paths import get_n5_part_file_path
+from kanji_examples.infrastructure.ruby_coverage import check_missing_ruby_based_on_kanji
+from kanji_examples.domain.ruby import is_valid_ruby
+from kanji_examples.infrastructure.sample_checks import has_empty_ruby_rt_tag
 
 
 @pytest.fixture

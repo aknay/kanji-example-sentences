@@ -1,9 +1,9 @@
-"""Build the samples of one JLPT level from tools/example_builder/src/<LEVEL>_*.txt.
+"""Build the samples of one JLPT level from kanji_examples/authoring/src/<LEVEL>_*.txt.
 
 Run from the repo root (needs requirements.txt):
-    python tools/example_builder/build.py N5           # check only
-    python tools/example_builder/build.py N5 --pairs   # also list every furigana reading used
-    python tools/example_builder/build.py N5 --write   # check, then write the YAML
+    python kanji_examples/authoring/build.py N5           # check only
+    python kanji_examples/authoring/build.py N5 --pairs   # also list every furigana reading used
+    python kanji_examples/authoring/build.py N5 --write   # check, then write the YAML
     python combine_back.py                             # then refresh the combined file
 
 Source lines:

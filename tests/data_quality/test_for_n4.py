@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from assets.get_example_sentences_file_path import get_example_sentence_file_path
+from kanji_examples.infrastructure.paths import get_example_sentence_file_path
 
 
 # Replace this with loading from a file if needed
