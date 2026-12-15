@@ -1,0 +1,459 @@
+1002290:2|お前、本当に大丈夫か。/Hey, are you really okay?
+1150110:1|彼女は家を失った人々に哀れみを感じました。/She felt pity for the people who had lost their homes.
+1150110:2|全てを失った王様の哀れな話を読みました。/I read the sad story of a king who lost everything.
+1150860:0|子供は親の愛情をたくさん受けて育ちました。/The child grew up with a lot of love from their parents.
+1152510:1|物語に出てくる男は、悪魔のような人でした。/The man in the story was like a devil.
+1152720:1|緊張して、ペンを強く握る癖がある。/I have a habit of gripping my pen tightly when I'm nervous.
+1152730:0|試合の後、二人の選手は握手をしました。/After the match, the two players shook hands.
+1153440:1|ガラスの食器を扱うときは、気をつけてください。/Please be careful when you handle glass dishes.
+1154860:1|駅の案内所で、ホテルへの行き方を聞きました。/I asked how to get to the hotel at the station information desk.
+1155150:1|この町は以前より便利になりました。/This town has become more convenient than before.
+1155400:0|彼は軍隊で高い位についています。/He holds a high rank in the army.
+1155400:1|王様は息子に位を譲りました。/The king passed the throne to his son.
+1155710:1|引っ越しを手伝ってくれるよう、友達に依頼しました。/I asked a friend to help me move.
+1155920:1|この国には偉大な歴史があります。/This country has a great history.
+1155980:+|この村は山に囲まれています。/This village is surrounded by mountains.
+1157510:1|国が異なれば、文化も異なる。/Different countries have different cultures.
+1158160:1|本を机から本棚に移した。/I moved the books from the desk to the bookshelf.
+1158400:1|次の会場まではバスで移動します。/We will travel to the next venue by bus.
+1158950:1|彼は法律に違反して、警察に捕まった。/He broke the law and was caught by the police.
+1163170:0|この鳥はペンギンの一種です。/This bird is a kind of penguin.
+1163340:1|電気が消えて、部屋は一瞬で暗くなった。/The lights went out and the room became dark in an instant.
+1164340:1|雨が一層強くなってきました。/The rain has become even heavier.
+1164510:1|チームが一体になって戦った。/The team fought together as one.
+1164740:1|彼の話は事実と一致しない。/His story does not match the facts.
+1165790:1|一般に、女性は男性より長生きだと言われている。/In general, women are said to live longer than men.
+1166510:0|一方が話しているとき、もう一方は静かに聞きましょう。/While one side is talking, the other side should listen quietly.
+1167820:1|秋になると、農家の人は稲を刈ります。/In autumn, farmers cut the rice plants.
+1168390:1|彼女は明るい印象の人です。/She gives a cheerful impression.
+1169610:1|その歌手は来年引退するそうだ。/I hear that singer will retire next year.
+1169660:1|本の文章を引用するときは、本の名前も書いてください。/When you quote from a book, please also write its title.
+1172400:1|彼はよく嘘をつくので、誰も信じない。/He often lies, so nobody believes him.
+1172830:1|お酒を飲んだら、絶対に運転してはいけません。/You must never drive after drinking alcohol.
+1172910:1|町をきれいにする運動に参加した。/I took part in a campaign to clean up the town.
+1173430:0|その店は日曜日は営業していません。/That store is not open on Sundays.
+1173660:1|雨が少ないと、野菜の値段に影響する。/Too little rain affects vegetable prices.
+1174760:0|月は地球の衛星です。/The moon is a satellite of the Earth.
+1174760:1|衛星放送で外国の番組を見ます。/I watch foreign programs on satellite TV.
+1174890:1|記者は鋭い質問をした。/The reporter asked a sharp question.
+1175300:0|来月、新しいアパートに越すつもりです。/I plan to move to a new apartment next month.
+1175300:1|寒い冬を越すと、暖かい春が来る。/Once we get through the cold winter, warm spring comes.
+1175570:1|/Please draw a circle.
+1176660:1|困っている人を援助するために、お金を集めた。/We collected money to help people in need.
+1176960:1|市長は駅の前で演説した。/The mayor gave a speech in front of the station.
+1177070:1|ろうそくの炎が風で揺れている。/The candle flame is swaying in the wind.
+1177180:1|私はたばこの煙が嫌いだ。/I hate cigarette smoke.
+1177500:0|眼鏡の縁が壊れてしまった。/The rim of my glasses broke.
+1177500:1|この茶碗には[金:きん]の[縁:ふち]がある。/This tea bowl has a gold rim.
+M|1177500|Rim; Edge; Brim
+1179040:0|工場から出た水で川が汚染された。/The river was polluted by water from the factory.
+1179320:1|/They went deeper into the forest.
+1179830:1|会社は客の要求に応じることにした。/The company decided to meet the customer's request.
+1180860:1|線路を横切るのは危険だ。/Crossing the railroad tracks is dangerous.
+1180900:1|道路を横断するときは、車に気をつけてください。/Be careful of cars when you cross the road.
+1181700:1|その国の王様は、とてもお金持ちだ。/The king of that country is very rich.
+1182500:0|沖に小さな船が見えます。/I can see a small boat offshore.
+1182500:1|泳いで沖まで行くのは危険だ。/It is dangerous to swim out to the open sea.
+1183510:1|冷蔵庫の温度を五度に下げた。/I lowered the refrigerator temperature to five degrees.
+1183590:1|彼女はいつも穏やかに話す。/She always speaks gently.
+1184370:0|/The down train from Tokyo is running late.
+1184370:1|山の下りは、上りより足が疲れる。/Going down a mountain tires your legs more than going up.
+1186760:1|化学の実験は面白い。/Chemistry experiments are interesting.
+1188270:1|何か冷たい物が飲みたい。/I want to drink something cold.
+1188490:1|昨日は疲れて、何もしなかった。/I was tired yesterday and did nothing.
+1189960:1|スープに牛乳を加えると、おいしくなる。/The soup tastes better if you add milk.
+1189980:1|あなたもこのグループに加わるつもりですか。/Are you going to join this group too?
+M|1189980|To join; To participate; To be added
+1190080:0|火の強さを加減してください。/Please adjust the strength of the flame.
+1190710:0|試験では、辞書の使用は可です。/You may use a dictionary in the exam.
+1190710:1|このアパートはペット可です。/Pets are allowed in this apartment.
+1190740:0|彼女は可愛らしい声で歌った。/She sang in a sweet voice.
+1191060:0|この仕事を明日までに終えるのは可能ですか。/Is it possible to finish this work by tomorrow?
+1191680:1|息子の嫁はとても優しい人だ。/My son's wife is a very kind person.
+1193880:1|火災のときは、エレベーターを使わないでください。/Do not use the elevator in case of fire.
+1195670:1|子供たちにお菓子をあげた。/I gave the children some sweets.
+1196970:0|お腹が空いたが、昼まで我慢した。/I was hungry, but I put up with it until noon.
+1198170:0|明日、新入生を歓迎する会があります。/There is a welcome party for new students tomorrow.
+1198170:1|山に登る会に入りました。/I joined a mountain climbing club.
+M|1198170|Meeting; Party; Association; Club
+1198430:0|すみません、お会計をお願いします。/Excuse me, could I have the bill, please?
+1198430:1|会計は全部で五千円でした。/The bill was 5,000 yen in total.
+1198910:0|この数学の問題は簡単に解ける。/This math problem can be solved easily.
+1198910:1|雪が解けて、春が来た。/The snow melted and spring came.
+M|1198910|To be solved; To melt; To come untied
+1199010:0|彼の言葉はいろいろに解釈できる。/His words can be interpreted in various ways.
+1199350:1|ハンドルを右に回すと、車は右に曲がる。/If you turn the wheel to the right, the car turns right.
+1200220:1|外で遊ぶときは、怪我をしないように気をつけて。/Be careful not to get hurt when you play outside.
+1200960:0|仕事のやり方を改善しなければなりません。/We need to improve the way we work.
+1200960:1|もっとサービスを改善してほしい。/I want them to improve their service more.
+1201260:1|兄は海外で働いている。/My older brother works overseas.
+1201860:0|たばこの灰が床に落ちた。/Cigarette ash fell on the floor.
+1202300:1|彼の部屋には古い絵画がある。/There is an old painting in his room.
+1202760:1|間もなく試合が開始される。/The match will begin soon.
+1203270:1|田中さんは今、席を外しています。/Tanaka is away from their desk right now.
+M|1203270|To remove; To take off; To leave (one's seat)
+1203540:1|二つの国は外交で問題を解決した。/The two countries solved the problem through diplomacy.
+1203800:1|雨なので、今日は外出しないことにした。/Since it's raining, I decided not to go out today.
+1204330:0|たばこは体に害がある。/Cigarettes are harmful to your body.
+1205780:0|出かける前に、電車の時間を確かめる。/I check the train times before I go out.
+1205830:0|/It is certain that it will rain.
+1205830:1|一番確実な方法を選んだ。/I chose the most reliable method.
+1206060:0|冷たい水で顔を洗って、目を覚ますことにした。/I decided to wash my face with cold water to wake up.
+1206070:0|夢から覚める前に、誰かの声が聞こえた。/Before I woke from the dream, I heard someone's voice.
+1206070:1|大きな音で目が覚めた。/I woke up because of a loud noise.
+1206060:1|昨日は六時に目を覚ました。/I woke up at six yesterday.
+1206080:0|彼は会社を辞める覚悟をしている。/He is prepared to quit the company.
+1206080:1|失敗する覚悟で挑戦した。/I took on the challenge, prepared to fail.
+1206120:1|牛の頭には二本の角がある。/A cow has two horns on its head.
+1207130:0|彼は一生、学問を続けた。/He continued his studies all his life.
+1207130:1|学問に終わりはない。/There is no end to learning.
+1208000:1|十を二で割ると、五になる。/Ten divided by two is five.
+1208360:1|留学生を助ける活動に参加した。/I took part in activities to help international students.
+1208920:1|その会社の株が上がった。/That company's stock went up.
+1210590:1|勘で答えたら、当たった。/I answered by intuition and got it right.
+1211510:0|彼の病気は完全に治った。/His illness is completely cured.
+1211630:1|準備が完了したら、知らせてください。/Please let me know when the preparations are complete.
+1212210:1|医者は患者の話をよく聞いた。/The doctor listened carefully to the patient.
+1212250:1|あの店員は感じのいい人だ。/That shop clerk is a pleasant person.
+1212260:0|太陽の暖かさを感じました。/I felt the warmth of the sun.
+1212330:0|寒くて、手の感覚がなくなった。/It was so cold that I lost the feeling in my hands.
+1212330:1|彼女は色の感覚がいい。/She has a good sense of color.
+1212380:0|両親に感謝の気持ちを伝えた。/I told my parents how grateful I am.
+1212410:1|彼は感情を顔に出さない。/He doesn't show his feelings on his face.
+1212450:1|いつも彼女の努力には感心する。/I always admire her hard work.
+1212960:0|私たちは新入生を歓迎する。/We welcome the new students.
+1212960:1|またいつでも来てください。歓迎します。/Please come again anytime. You are welcome.
+1213060:0|走ったので、汗が出てきた。/I ran, so I started to sweat.
+1213720:1|将来、サッカーの監督になりたい。/I want to become a soccer coach in the future.
+1214200:1|彼女はこのビルの管理を任されている。/She is in charge of managing this building.
+1214540:0|ジュースの缶を捨てた。/I threw away the juice can.
+1214540:1|缶のコーヒーを一本買った。/I bought a can of coffee.
+1215240:0|電車が出るまで、まだ間がある。/There is still some time before the train leaves.
+1215240:1|私の家には、間が三つある。/My house has three rooms.
+1215790:1|日本の文化に関する本を読んだ。/I read a book about Japanese culture.
+1215870:0|/I am interested in history.
+1216060:1|/There is a connection between the two events.
+1216250:0|正しい答えに丸をつけてください。/Please circle the correct answer.
+1216250:1|紙に大きな丸を書いた。/I drew a big circle on the paper.
+1216880:0|この値段は税金を含む。/This price includes tax.
+1216880:1|このジュースはビタミンを多く含んでいる。/This juice contains a lot of vitamins.
+1217270:1|男の人が岩に登っている。/A man is climbing a rock.
+1218190:1|日本の企業で働きたい。/I want to work for a Japanese company.
+1219510:1|プレゼントをもらって、とても嬉しい。/I'm very happy to have received a present.
+1220240:0|旗が風に揺れている。/The flag is waving in the wind.
+1220240:1|選手たちは国の旗を持って歩いた。/The athletes walked carrying their country's flag.
+1220870:0|国連は国際的な機関です。/The UN is an international organization.
+1221130:0|このカメラには便利な機能がたくさんある。/This camera has many useful functions.
+1221130:1|年を取ると、体の機能が弱くなる。/As we get older, our body functions get weaker.
+1221770:1|試合に負けた選手が気の毒だ。/I feel sorry for the players who lost the match.
+1222170:1|この国の気候は日本とよく似ている。/This country's climate is very similar to Japan's.
+1223150:1|/My memory is fading.
+1223340:1|卒業の記念に木を植えた。/We planted a tree to commemorate our graduation.
+1223440:0|/I took notes of the meeting.
+1224190:0|子供たちと遊んで、私が鬼になった。/I played tag with the children and I was "it".
+1225510:0|彼の話を疑う人はいない。/No one doubts his story.
+1225510:1|驚いて、自分の目を疑った。/I was so surprised that I couldn't believe my eyes.
+1226020:1|彼女は国会議員になった。/She became a member of the Diet.
+1226140:1|彼は会議の議長に選ばれた。/He was chosen as chairman of the meeting.
+1226510:0|お弁当箱にご飯を詰める。/I pack rice into the lunch box.
+1226510:1|もう少し席を詰めてください。/Please move a little closer together.
+1226960:0|駅は逆の方向ですよ。/The station is in the opposite direction.
+1226990:1|川の流れに逆らうのは大変だ。/It is hard to go against the flow of the river.
+1227610:0|夏に一週間の休暇を取った。/I took a week's vacation in the summer.
+1228180:0|この問題は生活に大きな影響を及ぼす。/This problem has a big effect on our lives.
+1228180:1|台風は町に大きな被害を及ぼした。/The typhoon caused great damage to the town.
+1228330:0|植物は根から水を吸収する。/Plants absorb water through their roots.
+1228330:1|子供は新しい言葉をすぐに吸収する。/Children quickly absorb new words.
+1229200:1|山で道に迷った人が救助された。/The person lost in the mountains was rescued.
+1229350:0|助けを求める声が聞こえた。/I heard a voice calling for help.
+1229880:0|地球は[球:きゅう]の形をしている。/The Earth has the shape of a sphere.
+1229880:1|この球の大きさを計算しなさい。/Calculate the size of this sphere.
+1230360:0|給料をもらったら、新しい靴を買う。/When I get my salary, I'll buy new shoes.
+1230380:0|旧正月は中国で大切な日だ。/The old (lunar) New Year is an important day in China.
+1230380:1|旧友と十年ぶりに会った。/I met an old friend for the first time in ten years.
+1231650:1|冬が去ると、春が来る。/When winter goes, spring comes.
+1232870:0|彼女の嘘を許すことはできない。/I cannot forgive her lie.
+1233630:0|この川は町に水を供給している。/This river supplies water to the town.
+1233630:1|台風で電気の供給が止まった。/The electricity supply stopped because of the typhoon.
+1234080:0|彼はオリンピックの競技に出た。/He competed in an Olympic event.
+1234080:1|水泳は人気のある競技です。/Swimming is a popular sport.
+1236690:1|昨日、恐ろしい事件が起きた。/A terrible incident happened yesterday.
+1237510:0|この時計は狂っている。/This clock is not working right.
+1237510:1|雨が降ると、予定が狂う。/If it rains, our plans will be upset.
+1237820:1|/My heart pounded.
+1239560:1|友達とテレビ局を見学した。/I visited a TV station with my friends.
+1240530:0|運動会で赤い玉を投げた。/We threw red balls at the sports festival.
+1240810:0|父は毎朝七時に勤めに出る。/My father leaves for work at seven every morning.
+1240810:1|彼は三十年の勤めを終えた。/He finished thirty years of service.
+1241750:0|走って、足の筋を痛めた。/I ran and hurt a tendon in my leg.
+1241750:1|彼の話は筋が通らない。/His story doesn't make sense.
+1241810:1|泳ぐと、体の筋肉が強くなる。/Swimming makes your muscles stronger.
+1241880:1|/Tension between the two countries is rising.
+1242420:1|その町には近代的な建物が多い。/There are many modern buildings in that town.
+1242590:1|金がなくて、何も買えない。/I have no money, so I can't buy anything.
+M|1242590|Money
+1242600:1|彼女は金の指輪をしている。/She is wearing a gold ring.
+M|1242600|Gold
+1242700:0|ここに金額を記入してください。/Please write the amount here.
+1243940:0|彼は美しい句を作った。/He composed a beautiful verse.
+1243940:1|この文は三つの句に分けられる。/This sentence can be divided into three phrases.
+1244350:0|病気で苦しむ人を助けたい。/I want to help people who are suffering from illness.
+1244560:0|歯の苦痛で眠れなかった。/I couldn't sleep because of the pain in my tooth.
+1244560:1|人の前で話すのは苦痛だ。/Speaking in front of people is agony for me.
+1244680:1|大人になって、親の苦労が分かった。/When I grew up, I understood my parents' hardships.
+1244960:0|地震に備えることが大切だ。/It is important to prepare for earthquakes.
+1244960:1|台風に備えるために、食べ物を買った。/I bought food to prepare for the typhoon.
+1245280:1|空の缶を捨ててください。/Please throw away the empty cans.
+1247030:1|彼は同じ間違いを繰り返している。/He keeps repeating the same mistake.
+1247470:1|学校で地震の訓練をした。/We had an earthquake drill at school.
+1247660:0|軍が町を守っている。/The army is protecting the town.
+1247660:1|彼の父は軍で働いている。/His father works in the military.
+1248710:1|軍隊が国境に向かった。/The troops headed for the border.
+1249470:1|最近の若者は本を読まない傾向がある。/Young people these days tend not to read books.
+1249660:1|刑事になるのが子供の頃の夢だった。/Becoming a detective was my childhood dream.
+1250190:1|新しいアパートの契約をした。/I signed the contract for a new apartment.
+1250620:0|学校の掲示を見て、試験の日を知った。/I learned the exam date from a notice at school.
+1250720:0|私は先生に深い敬意を持っている。/I have deep respect for my teacher.
+1250830:1|景気が悪くて、仕事が見つからない。/The economy is bad and I can't find a job.
+1251130:1|父は小さなレストランを経営している。/My father runs a small restaurant.
+1252360:1|警察は運転手に警告した。/The police gave the driver a warning.
+1253060:1|彼女は芸術を学ぶため、パリへ行った。/She went to Paris to study art.
+1253310:1|学校の文化祭で劇をした。/We put on a play at the school festival.
+1253920:0|彼はまだ経験に欠ける。/He still lacks experience.
+1253920:1|大切な茶碗が欠けてしまった。/My precious tea bowl got chipped.
+1253950:1|新しい車に欠陥が見つかった。/A defect was found in the new car.
+1254670:0|出かける前に靴のひもを結ぶ。/I tie my shoelaces before going out.
+1254670:1|二つの会社は契約を結んだ。/The two companies concluded a contract.
+1254690:1|一生懸命勉強した結果、合格できた。/As a result of studying hard, I was able to pass.
+1254730:0|/I studied hard, but in the end I failed.
+1255020:1|長い話し合いの後、やっと結論が出た。/After a long discussion, we finally reached a conclusion.
+1255430:1|月に一回、ジムに行く。/I go to the gym once a month.
+1255880:0|月曜の朝は電車が混む。/Trains are crowded on Monday mornings.
+1257500:1|京都には古い建築が多い。/There is a lot of old architecture in Kyoto.
+1257590:0|憲法は国の一番大切な法律だ。/The constitution is a country's most important law.
+1257590:1|学校で日本の憲法について学んだ。/We learned about Japan's constitution at school.
+1257890:1|空港で荷物の検査を受けた。/My baggage was inspected at the airport.
+1258200:1|国民には選挙で投票する権利がある。/Citizens have the right to vote in elections.
+1258950:0|重い荷物を持って、肩が痛い。/My shoulders hurt from carrying heavy bags.
+1259620:1|彼は見事に試験に合格した。/He passed the exam brilliantly.
+1259820:0|友達の見送りに空港へ行った。/I went to the airport to see my friend off.
+1259930:0|費用がいくらかかるか見当がつかない。/I have no idea how much it will cost.
+1259930:1|犯人の見当はもうついている。/We already have an idea who the culprit is.
+1260330:1|鳥が家の軒に巣を作った。/A bird made a nest under the eaves of the house.
+M|1260330|Eaves
+1260670:1|彼女は元歌手だ。/She is a former singer.
+1261140:0|子供たちが広い原で遊んでいる。/Children are playing in a wide field.
+1261140:1|原には花がたくさん咲いている。/Many flowers are blooming in the field.
+M|1261140|Plain; Field
+1263490:0|彼は気持ちを言葉で表した。/He expressed his feelings in words.
+1263510:0|/Stars appeared in the sky.
+1263710:1|夢と現実は違う。/Dreams and reality are different.
+1263750:1|科学者はその不思議な現象を調べた。/Scientists studied that strange phenomenon.
+1263760:0|警察が事件の現場に来た。/The police came to the scene of the incident.
+1263810:1|現代の若者は忙しい。/Young people today are busy.
+1264640:0|参加者は二十歳以上の人に限る。/Participation is limited to people aged twenty or over.
+1264640:1|/Not all teachers are necessarily kind.
+1264770:1|個人の自由を大切にするべきだ。/We should value individual freedom.
+1267610:0|動物園で虎を見た。/I saw a tiger at the zoo.
+1267610:1|虎は猫に似ている。/Tigers look like cats.
+1267740:1|私は自分の国を誇りに思っている。/I am proud of my country.
+1268770:0|私たちは互いに助け合っている。/We help each other.
+1269330:1|明日は晴れ[後:のち]曇りです。/Tomorrow will be sunny, later cloudy.
+1270910:0|この[語:ご]の意味を教えてください。/Please tell me the meaning of this word.
+1270910:1|中国から来た[語:ご]が多い。/Many words came from China.
+1270990:1|真実を語るのは難しい。/It is difficult to tell the truth.
+1271010:0|私は語学が得意だ。/I am good at languages.
+1271310:0|私の説明が悪くて、誤解された。/I explained it badly and was misunderstood.
+1271750:1|このシャツを大きいサイズに交換してください。/Please exchange this shirt for a larger size.
+1271990:0|二人は三年交際して、結婚した。/The two dated for three years and got married.
+1271990:1|両親は私たちの交際に反対している。/My parents are against our relationship.
+1272950:1|祭りの光景を写真に撮った。/I took a photo of the festival scene.
+1274640:1|先生は学生を公平に扱う。/The teacher treats students fairly.
+1275130:0|薬の効果はすぐに現れた。/The medicine took effect immediately.
+1277080:1|上を向くと、星が見えた。/When I looked up, I could see the stars.
+1277100:1|話している人に顔を向けてください。/Please turn your face toward the person speaking.
+1277500:1|この服は私の好みに合わない。/These clothes are not to my taste.
+1278380:1|天気が良くて幸いだ。/Luckily the weather is good.
+1278400:1|幸福はお金では買えない。/Happiness can't be bought with money.
+1279680:1|忙しくて、子供に構う時間がない。/I'm so busy that I have no time to look after the children.
+1279730:1|作文の構成を考える。/I think about the structure of my essay.
+1281170:0|値段だけでなく、質も考慮する必要がある。/We need to consider not only the price but also the quality.
+1281890:1|食事中は行儀よくしなさい。/Behave yourself during meals.
+M|1283700|High speed
+1284480:1|三人で力を合わせた。/The three of us worked together.
+1284600:0|彼は大学の入学試験に合格した。/He passed the university entrance exam.
+1284600:1|合格の知らせを聞いて、泣いてしまった。/I cried when I heard that I had passed.
+1284740:1|合計でいくらになりますか。/How much is it in total?
+1284930:1|彼は手で合図を送った。/He signaled with his hand.
+1285520:1|豪華なホテルに泊まった。/I stayed at a luxurious hotel.
+1285790:1|彼は病気を克服して、仕事に戻った。/He overcame his illness and returned to work.
+1286170:0|国家のために働きたい。/I want to work for my country.
+1286170:1|新しい国家が生まれた。/A new nation was born.
+1286240:1|新しい法律が国会で決まった。/A new law was passed in the Diet.
+1286320:1|この川が国境になっている。/This river forms the border.
+1287070:1|税金を払うのは国民の義務だ。/Paying taxes is the duty of citizens.
+1287280:1|米や麦は穀物だ。/Rice and wheat are grains.
+1288640:1|骨折が治るまで、一か月かかった。/It took a month for the fracture to heal.
+1288940:1|今にきっと上手になるよ。/You'll surely get good at it before long.
+1289070:1|今回の試験は難しかった。/The exam this time was difficult.
+1290020:1|この草は根が長くて、なかなか抜けない。/This weed has long roots and won't come out.
+M|1290020|Root
+1290560:1|急に質問されて、頭が混乱した。/I was suddenly asked a question and got confused.
+1290810:1|天気が店の売り上げを左右する。/The weather affects the store's sales.
+1291070:0|二人の力には大きな差がある。/There is a big difference in the two people's strength.
+1291730:0|犬が鎖につながれている。/The dog is tied up with a chain.
+1291730:1|門に鎖をかけた。/I put a chain on the gate.
+1293850:1|この映画は最高だ。/This movie is the best!
+1294220:0|今日の最低気温は五度だった。/Today's lowest temperature was five degrees.
+1294220:1|友達に嘘をつくなんて最低だ。/Lying to a friend is awful.
+1294630:1|彼女は才能を仕事に生かしている。/She makes use of her talent in her work.
+1296120:0|裁判は来週開かれる。/The trial will be held next week.
+1296120:1|彼は裁判で負けた。/He lost in court.
+1296300:1|緊急の際は、このボタンを押してください。/In an emergency, please press this button.
+1296680:1|彼には何の罪もない。/He is not guilty of anything.
+1296820:1|健康は大切な財産だ。/Health is a precious asset.
+1297510:0|私の夢は作家になることだ。/My dream is to become a writer.
+1297540:1|作業が終わったら、休んでください。/Please rest when you finish the work.
+1297650:0|この歌は誰が作曲しましたか。/Who composed this song?
+1297910:1|その作家の作品を全部読んだ。/I have read all of that author's works.
+1298960:1|財布に千円の札が三枚ある。/I have three 1,000 yen bills in my wallet.
+1299030:0|人を殺すことは重い罪だ。/Killing a person is a serious crime.
+1299030:1|むやみに動物を殺してはいけない。/You must not kill animals without reason.
+1304200:0|私はその計画に賛成です。/I agree with the plan.
+1304350:0|人間は酸素がないと生きられない。/Humans can't live without oxygen.
+1304350:1|高い山の上は酸素が少ない。/There is little oxygen at the top of a high mountain.
+1304480:0|残りは明日やりましょう。/Let's do the rest tomorrow.
+1305700:0|明日、先生のお話を伺うつもりです。/I plan to hear what the teacher has to say tomorrow. (Humble)
+1307710:0|鏡で自分の姿を見た。/I looked at myself in the mirror.
+1307710:1|霧で彼の姿が見えなかった。/I couldn't see him because of the fog.
+1308080:0|日曜日に駅の前で[市:いち]が開かれる。/A market is held in front of the station on Sundays.
+1308080:1|この町では毎朝、魚の[市:いち]が立つ。/A fish market is held in this town every morning.
+M|1308080|Market; Fair
+1308300:1|その[市場:いちば]は新鮮な魚で有名だ。/That market is famous for fresh fish.
+M|1308300|Market; Marketplace
+1309670:1|時計の針が三時を指す。/The clock hands point to three.
+1309950:0|先生が学生を指導しています。/The teacher is guiding the students.
+1310130:1|会社から交通費が支給される。/The company provides transportation expenses.
+1310260:0|旅行の支度はもうできましたか。/Are you ready for the trip?
+1310270:0|一つの会社が市場を支配している。/One company controls the market.
+1310950:0|交通事故で三人が死亡した。/Three people died in a traffic accident.
+1310950:1|死亡の原因はまだ分からない。/The cause of death is still unknown.
+1311870:0|この道は海に至る。/This road leads to the sea.
+1311870:1|結婚に至るまで、五年かかった。/It took five years until they got married.
+1312250:0|試しに食べてみたら、おいしかった。/I tried eating it and it was delicious.
+1312250:1|何でも試しにやってみよう。/Let's give everything a try.
+1312260:1|新しい方法を試すことにした。/I decided to try a new method.
+1312780:+|会社を作るには資本が必要だ。/You need capital to start a company.
+1312970:1|ペットを飼うのは大変だ。/Keeping a pet is hard work.
+1314010:0|家の事情で学校を辞めた。/I left school because of family circumstances.
+1317110:0|この地図は駅までの道を示している。/This map shows the way to the station.
+1317110:1|感謝の気持ちを示すことが大切だ。/It is important to show gratitude.
+1318000:1|それはあなた自身の問題だ。/That is your own problem.
+1318090:0|私は山や海などの自然が大好きです。/I love nature, such as mountains and the sea.
+1318340:1|暗くなると、電気が自動でつく。/The lights turn on automatically when it gets dark.
+1319060:1|式は十時に始まる。/The ceremony begins at ten o'clock.
+1319750:1|信用を失うのは簡単だ。/It is easy to lose trust.
+1319860:1|会社が倒産して、彼は失業した。/The company went bankrupt and he lost his job.
+1320810:1|秋になると、この木に赤い[実:み]がなる。/In autumn, this tree bears red fruit.
+1321110:0|実際に行ってみたら、静かな町でした。/When I actually went there, it was a quiet town.
+1321140:1|学校でアンケートを実施した。/We carried out a survey at school.
+1322990:0|私は田中という者です。/My name is Tanaka. (Humble)
+1322990:1|家の者に伝えておきます。/I will tell my family.
+1325260:1|彼は自分の主義を変えない。/He doesn't change his principles.
+1326320:1|日本の主要な都市を旅行した。/I traveled to Japan's major cities.
+1326990:1|このボタンはすぐ取れる。/This button comes off easily.
+1327410:0|お手間を取らせて、すみません。/I'm sorry to take up your time.
+1328170:0|何かお手伝いしましょうか。/Shall I help you with something?
+1328310:0|手品を見て、みんな驚いた。/Everyone was surprised to see the magic trick.
+1331530:1|彼は医者の仕事に就くつもりだ。/He plans to become a doctor.
+1331840:0|兄はカリフォルニア州に住んでいる。/My older brother lives in the state of California.
+1333150:1|この靴下は臭い。/These socks smell.
+1333450:1|週に三回、日本語を勉強する。/I study Japanese three times a week.
+1333750:1|音楽があると、勉強に集中できない。/I can't concentrate on studying when there is music.
+1334150:0|私は静かな住宅地に住んでいます。/I live in a quiet residential area.
+1335570:1|渋滞で会議に遅れた。/I was late for the meeting because of a traffic jam.
+1337300:1|このホテルに宿泊する予定です。/I plan to stay at this hotel.
+1337370:0|誕生日の祝いに時計をもらった。/I got a watch for my birthday.
+1337370:1|友達の合格のお祝いをしよう。/Let's celebrate our friend passing the exam.
+1338400:1|旅行の楽しみは人との出会いだ。/The joy of traveling is meeting people.
+1339260:1|ご出身はどちらですか。/Where are you from?
+1340820:1|自分の考えを述べるのは難しい。/It is difficult to state your own ideas.
+1341210:0|ドアを開けた瞬間、猫が飛び出した。/The moment I opened the door, the cat jumped out.
+1341210:1|家族の顔を見た瞬間、安心した。/The moment I saw my family's faces, I felt relieved.
+1342220:1|背の高い順に並んでください。/Please line up in order of height.
+1344410:1|困っている人を助けるのは当然だ。/It is natural to help people in trouble.
+1345020:0|その国の女王は九十歳だ。/The queen of that country is ninety years old.
+1345020:1|女王は国民に手を振った。/The queen waved to the people.
+1345640:1|日曜日を除く毎日、店は開いている。/The store is open every day except Sunday.
+1347200:1|最近、商売がうまくいかない。/Business hasn't been going well lately.
+1347530:1|奨学金を申請しなければならない。/I need to apply for a scholarship.
+1347830:1|犬が小屋で寝ている。/The dog is sleeping in its doghouse.
+1349480:1|彼は危険を承知で山に登った。/He climbed the mountain, knowing it was dangerous.
+1349520:1|この計画には部長の承認が必要だ。/This plan needs the department head's approval.
+1349590:1|小さな間違いが大きな事故を招く。/A small mistake can cause a big accident.
+1349610:1|彼を家に招待しようと思う。/I am thinking of inviting him to my house.
+1349860:1|庭に松を植えた。/I planted a pine tree in the garden.
+1350290:1|エアコンは電気をたくさん消費する。/Air conditioners consume a lot of electricity.
+1350340:0|火事を見て、すぐ消防に電話した。/I saw the fire and called the fire department right away.
+1351030:1|薬を飲んだら、症状がよくなった。/My symptoms improved after I took the medicine.
+1351040:1|時間がないので、細かい説明は省く。/I'm out of time, so I'll skip the detailed explanation.
+1351560:1|二人の意見が衝突した。/The two people's opinions clashed.
+1351680:0|自分が正しいことを証明したい。/I want to prove that I am right.
+1351680:1|年齢を証明する物を見せてください。/Please show me something that proves your age.
+1351910:1|作文のコンテストで賞をもらった。/I won a prize in the essay contest.
+1352060:1|言葉の違いが障害になった。/The language difference became an obstacle.
+1352150:0|川の[上:かみ]の方へ歩いた。/I walked up the river.
+1352150:1|短歌の[上:かみ]の句を覚えた。/I memorized the first half of the tanka poem.
+M|1352150|Upper part; Upstream; First half
+1352170:0|この本は[上:じょう]と[下:げ]の二冊に分かれている。/This book is divided into two volumes, one and two.
+1352170:1|健康[上:じょう]の理由で会社を辞めた。/I left the company for health reasons.
+M|1352170|First volume; Superior; In terms of (suffix)
+1352980:0|兄は大学に入るために上京しました。/My older brother moved to Tokyo to enter university.
+1355710:1|城の周りに桜の木がある。/There are cherry trees around the castle.
+1355790:0|みんなで話し合う場を作った。/We made a place for everyone to talk.
+1355790:1|その場ですぐに答えられなかった。/I couldn't answer on the spot.
+1355910:1|この映画で一番好きな場面は最後だ。/My favorite scene in this movie is the last one.
+1355970:0|彼は常に仕事のことを考えています。/He is always thinking about work.
+1355970:1|外を歩くときは、常に車に注意している。/I always watch out for cars when I walk outside.
+1356700:1|状況はだんだん悪くなっている。/The situation is gradually getting worse.
+1357030:1|この車を友達に譲るつもりだ。/I plan to give this car to a friend.
+1357990:0|展示品に手を触れないでください。/Please do not touch the exhibits.
+1357990:1|花は手が触れると、落ちてしまった。/When my hand touched the flower, it fell.
+1358530:1|家族全員で食卓を囲んだ。/The whole family sat around the dining table.
+1358600:1|冷凍食品は便利だ。/Frozen foods are convenient.
+1358620:1|体にいい食物をとりましょう。/Let's eat food that is good for the body.
+1358660:0|夏の暑さで食欲がありません。/I have no appetite because of the summer heat.
+1358760:1|猿のお尻は赤い。/Monkeys' bottoms are red.
+1358870:1|子供の背は毎年伸びる。/Children grow taller every year.
+M|1358870|To stretch; To extend; To grow
+1359150:1|信仰の自由は大切だ。/Freedom of religion is important.
+1359240:1|信号が赤になったら、止まってください。/Please stop when the light turns red.
+1359620:1|一度嘘をつくと、信用を失う。/Once you lie, you lose people's trust.
+1359730:0|私たちは互いに信頼している。/We trust each other.
+1359730:1|彼は信頼できるリーダーだ。/He is a leader you can rely on.
+1360410:0|父はサッカーの審判をしている。/My father is a soccer referee.
+1360410:1|審判が笛を吹いて、試合が終わった。/The referee blew the whistle and the match ended.
+1360770:0|心臓は体の大切な部分です。/The heart is an important part of the body.
+1360770:1|走ったので、心臓がどきどきしている。/I ran, so my heart is pounding.
+1361000:0|私は子供の心理を研究しています。/I am researching child psychology.
+1361000:1|彼の心理を理解するのは難しい。/It is difficult to understand his state of mind.
+1361110:0|雪の日は慎重に運転してください。/Please drive carefully on snowy days.
+1361510:1|明日から新たな生活が始まる。/A new life starts tomorrow.
+1362730:1|水不足が深刻になっている。/The water shortage is becoming serious.
+1362890:1|旅行に申し込むために、会社に電話した。/I called the company to sign up for the tour.
+1363050:1|遅れて申し訳ない。/I'm sorry I'm late.
+1363740:1|子供は親の真似をする。/Children imitate their parents.
+1364520:0|歯の神経が痛い。/The nerve in my tooth hurts.
+1365050:1|彼とは子供の頃から親しい。/I have been close to him since childhood.
+1365460:0|病院で診察を受けました。/I was examined at the hospital.
+1365460:1|/The doctor examines the patients.
+1365520:1|日本に来て、新しい習慣が身についた。/Since coming to Japan, I have picked up new habits.
+1365770:0|あなたの身長は何センチですか。/How many centimeters tall are you?
+1365770:1|息子の身長は父親より高い。/My son is taller than his father.
+1365990:0|時計の針を一時間進めてください。/Please move the clock hands forward one hour.
+1366190:1|医学の進歩で、多くの病気が治るようになった。/Thanks to advances in medicine, many illnesses can now be cured.
+1366310:0|彼女の声は震えていた。/Her voice was trembling.
+1366310:1|寒くて体が震える。/I'm so cold that I'm shivering.
+1366770:0|人間は言葉を使う動物だ。/Humans are animals that use language.
+1367010:1|日本のアニメは海外でも人気だ。/Japanese anime is popular overseas too.
+1367380:1|ここは人工の島だ。/This is a man-made island.

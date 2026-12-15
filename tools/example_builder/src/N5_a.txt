@@ -1,0 +1,190 @@
+1001710|お菓子を食べます。/I eat sweets.|このお菓子はとても甘いです。/This sweet is very sweet.|子供はお菓子が大好きです。/Children love sweets.
+1001820|お金がありません。/I have no money.|すみません、お金を貸してください。/Excuse me, please lend me some money.|お金をたくさん使いました。/I spent a lot of money.
+1001830|お兄さんは何歳ですか。/How old is your older brother?|友達のお兄さんは先生です。/My friend's older brother is a teacher.|お兄さんと一緒に公園へ行きました。/I went to the park with my older brother.
+1001990|あの人は田中さんのお姉さんです。/That person is Tanaka's older sister.|お姉さんは料理が上手ですね。/Your older sister is good at cooking, isn't she?|お姉さんに本を借りました。/I borrowed a book from my older sister.
+1002100|お手洗いはどこですか。/Where is the restroom?|お手洗いに行きたいです。/I want to go to the restroom.|お手洗いは二階にあります。/The restroom is on the second floor.
+1002430|お茶を飲みませんか。/Would you like to drink some tea?|熱いお茶が好きです。/I like hot tea.|お茶とコーヒーとどちらがいいですか。/Which would you like, tea or coffee?
+1002590|お父さんはお元気ですか。/Is your father well?|お父さんは毎朝新聞を読みます。/Dad reads the newspaper every morning.|昨日、お父さんと映画を見ました。/I watched a movie with my dad yesterday.
+1002610|お腹が空きました。/I'm hungry.|お腹が痛いです。/My stomach hurts.|もうお腹がいっぱいです。/I'm already full.
+1002650|お母さんはどこですか。/Where is your mother?|お母さんと一緒に買い物に行きます。/I go shopping with my mother.|お母さんの料理はとてもおいしいです。/My mother's cooking is very delicious.
+1151260|今日は天気が悪いです。/The weather is bad today.|たばこは体に悪いです。/Cigarettes are bad for your health.|頭が痛くて、気分も悪いです。/My head hurts, and I feel sick too.
+1153520|飴を一つください。/Please give me one candy.|この飴は甘いです。/This candy is sweet.|弟に飴をあげました。/I gave my younger brother some candy.
+1153670|この店は安いです。/This store is cheap.|もっと安い靴はありますか。/Do you have any cheaper shoes?|安くておいしいレストランを知っていますか。/Do you know a cheap and delicious restaurant?
+1154330|この部屋は暗いです。/This room is dark.|外はもう暗いですよ。/It's already dark outside.|暗いですから、電気をつけてください。/It's dark, so please turn on the light.
+1156800|この言葉の意味は何ですか。/What is the meaning of this word?|この漢字の意味がわかりません。/I don't understand the meaning of this kanji.|辞書で意味を調べます。/I look up the meaning in a dictionary.
+1157070|椅子に座ってください。/Please sit on the chair.|教室に椅子がたくさんあります。/There are many chairs in the classroom.|この椅子は新しいです。/This chair is new.
+1158880|いいえ、違います。/No, that's wrong.|私の傘はこれと違います。/My umbrella is different from this one.|答えが違いますよ。/The answer is wrong.
+1159980|兄は医者です。/My older brother is a doctor.|病気ですから、医者に行きます。/I'm sick, so I'm going to the doctor.|医者はこの病院にいます。/The doctor is in this hospital.
+1160790|一ページを読んでください。/Please read page one.|一から十まで日本語で言ってください。/Please say from one to ten in Japanese.|一月はとても寒いです。/January is very cold.
+1160820|りんごを一つください。/One apple, please.|机の上に卵が一つあります。/There is one egg on the desk.|質問が一つあります。/I have one question.
+1162130|東京に[一月:ひとつき]いました。/I was in Tokyo for one month.|[一月:ひとつき]前に日本へ来ました。/I came to Japan one month ago.|この仕事は[一月:ひとつき]かかります。/This job takes one month.
+1163400|一緒に帰りましょう。/Let's go home together.|家族と一緒に晩ご飯を食べます。/I eat dinner together with my family.|友達と一緒に映画を見ました。/I watched a movie with a friend.
+1165970|この山が一番高いです。/This mountain is the highest.|果物の中でりんごが一番好きです。/Among fruits, I like apples the most.|一番安い切符はいくらですか。/How much is the cheapest ticket?
+1169250|このドアを引いてください。/Please pull this door.|わからない言葉は辞書を引きます。/I look up words I don't know in a dictionary.|私は風邪を引きました。/I caught a cold.
+1169870|毎朝コーヒーを飲みます。/I drink coffee every morning.|何を飲みますか。/What will you drink?|寝る前に薬を飲んでください。/Please take the medicine before going to bed.
+1171010|右に曲がってください。/Please turn right.|銀行は駅の右にあります。/The bank is to the right of the station.|右の手が痛いです。/My right hand hurts.
+1171900|今日は雨です。/It's rainy today.|雨が降っています。/It is raining.|雨ですから、傘を持って行きます。/It's raining, so I'll take an umbrella.
+1173720|映画が好きです。/I like movies.|昨日の映画は面白かったです。/Yesterday's movie was interesting.|日曜日に映画を見に行きませんか。/Would you like to go see a movie on Sunday?
+1173750|映画館は駅の前にあります。/The movie theater is in front of the station.|土曜日に映画館へ行きました。/I went to the movie theater on Saturday.|この町には映画館が二つあります。/There are two movie theaters in this town.
+1174340|夏は海で泳ぎます。/I swim in the sea in summer.|昨日、プールで泳ぎました。/I swam in the pool yesterday.|この川で泳がないでください。/Please don't swim in this river.
+1174420|英語を話しますか。/Do you speak English?|これは英語で何と言いますか。/How do you say this in English?|兄は学校で英語を教えています。/My older brother teaches English at a school.
+1175140|駅はどこですか。/Where is the station?|家から駅まで歩きます。/I walk from home to the station.|駅で友達を待っています。/I'm waiting for a friend at the station.
+1177800|学校は家から遠いです。/The school is far from my house.|駅はここから遠いですか。/Is the station far from here?|遠いですから、バスで行きましょう。/It's far, so let's go by bus.
+1178590|鉛筆で書いてください。/Please write with a pencil.|鉛筆を二本買いました。/I bought two pencils.|この鉛筆はだれのですか。/Whose pencil is this?
+1178940|手が汚いです。/My hands are dirty.|汚い服を洗濯します。/I wash dirty clothes.|弟の部屋はいつも汚いです。/My younger brother's room is always dirty.
+1179330|奥さんはお元気ですか。/How is your wife?|先生の奥さんは日本人です。/The teacher's wife is Japanese.|田中さんは奥さんと買い物に行きました。/Mr. Tanaka went shopping with his wife.
+1180470|このボタンを押してください。/Please press this button.|ドアを押して入ります。/I push the door and go in.|後ろから押さないでください。/Please don't push from behind.
+1180570|机の横に窓があります。/There is a window beside the desk.|本屋は銀行の横です。/The bookstore is next to the bank.|私の横に座ってください。/Please sit next to me.
+1182030|黄色い花が咲いています。/Yellow flowers are blooming.|妹は黄色い帽子が好きです。/My younger sister likes yellow hats.|この果物は黄色くて甘いです。/This fruit is yellow and sweet.
+1183720|音楽が好きです。/I like music.|毎晩音楽を聞きます。/I listen to music every night.|どんな音楽が好きですか。/What kind of music do you like?
+1184140|猫は椅子の下にいます。/The cat is under the chair.|木の下で休みましょう。/Let's rest under the tree.|机の下に鞄を置きました。/I put my bag under the desk.
+1185200|私は歌が下手です。/I'm bad at singing.|兄は料理がとても下手です。/My older brother is very bad at cooking.|下手ですが、ギターを弾くのが好きです。/I'm not good at it, but I like playing the guitar.
+1191320|夏は暑いです。/Summer is hot.|夏に海へ行きます。/I go to the sea in summer.|夏と冬とどちらが好きですか。/Which do you like, summer or winter?
+1191420|夏休みは七月からです。/Summer vacation starts in July.|夏休みに国へ帰ります。/I'll return to my country during summer vacation.|夏休みに何をしましたか。/What did you do during summer vacation?
+1191730|私の家は小さいです。/My house is small.|七時に家へ帰ります。/I go home at seven.|今晩、友達が家に来ます。/A friend is coming to my house tonight.
+1192150|家族は五人です。/There are five people in my family.|家族の写真を見せてください。/Please show me a photo of your family.|家族と京都へ旅行に行きました。/I went on a trip to Kyoto with my family.
+1192280|先生の家庭は子供が三人います。/There are three children in the teacher's family.|田中さんの家庭は明るくて楽しいです。/Tanaka's home is cheerful and fun.|家庭で日本語を話しますか。/Do you speak Japanese at home?
+1193060|果物を食べましょう。/Let's eat some fruit.|どの果物が一番好きですか。/Which fruit do you like best?|八百屋で果物を買いました。/I bought fruit at the greengrocer.
+1193180|この歌を知っていますか。/Do you know this song?|日本の歌が好きです。/I like Japanese songs.|友達は歌がとても上手です。/My friend is very good at singing.
+1194290|明日は火曜日です。/Tomorrow is Tuesday.|火曜日にテストがあります。/There is a test on Tuesday.|火曜日の午後は暇です。/I'm free on Tuesday afternoon.
+1194500|きれいな花ですね。/What a pretty flower.|庭に赤い花が咲いています。/Red flowers are blooming in the garden.|母に花をあげました。/I gave my mother flowers.
+1194870|花瓶に花を入れます。/I put flowers in the vase.|この花瓶は高いです。/This vase is expensive.|花瓶はテーブルの上にあります。/The vase is on the table.
+1195430|この荷物は重いです。/This luggage is heavy.|荷物をここに置いてください。/Please put your luggage here.|荷物が多いですから、タクシーに乗ります。/I have a lot of luggage, so I'll take a taxi.
+1198180|三時に会いましょう。/Let's meet at three.|駅で友達に会いました。/I met a friend at the station.|明日、先生に会いに行きます。/I'm going to see my teacher tomorrow.
+1198550|会社へ行きます。/I go to the office.|父の会社は駅に近いです。/My father's company is near the station.|会社は九時から五時までです。/Work is from nine to five.
+1201190|海で泳ぎたいです。/I want to swim in the sea.|この町は海に近いです。/This town is near the sea.|夏休みに家族と海へ行きました。/I went to the sea with my family during summer vacation.
+1201940|灰皿はどこですか。/Where is the ashtray?|すみません、灰皿をください。/Excuse me, an ashtray please.|この部屋に灰皿はありません。/There is no ashtray in this room.
+1202170|皆さん、おはようございます。/Good morning, everyone.|皆さん、静かにしてください。/Everyone, please be quiet.|家族の皆さんはお元気ですか。/Is everyone in your family well?
+1202270|この絵はきれいですね。/This picture is pretty, isn't it?|妹は絵が上手です。/My younger sister is good at drawing.|子供が犬の絵をかいています。/A child is drawing a picture of a dog.
+1202450|窓を開けてください。/Please open the window.|ドアを開けて、外に出ます。/I open the door and go outside.|暑いですから、窓を開けましょう。/It's hot, so let's open the window.
+1203090|階段はどこですか。/Where are the stairs?|階段を上ってください。/Please go up the stairs.|エレベーターの横に階段があります。/There are stairs next to the elevator.
+1203250|外は寒いです。/It's cold outside.|子供は外で遊んでいます。/The children are playing outside.|今日は外で食べましょう。/Let's eat out today.
+1203260|他に質問はありますか。/Are there any other questions?|他の店にも行きましょう。/Let's go to other shops too.|この色は好きじゃありません。他の色はありますか。/I don't like this color. Do you have another color?
+1203620|外国へ行きたいです。/I want to go to a foreign country.|外国の切手がたくさんあります。/I have many foreign stamps.|姉は外国で働いています。/My older sister works abroad.
+1203650|この町には外国人が多いです。/There are many foreigners in this town.|私のクラスに外国人が三人います。/There are three foreigners in my class.|あの外国人は日本語が上手です。/That foreigner is good at Japanese.
+1206050|毎日漢字を五つ覚えます。/I memorize five kanji every day.|私の名前を覚えていますか。/Do you remember my name?|この言葉を覚えてください。/Please memorize this word.
+1206110|次の角を曲がってください。/Please turn at the next corner.|あの角に交番があります。/There is a police box on that corner.|角の店でパンを買いました。/I bought bread at the shop on the corner.
+1206730|学校は八時半に始まります。/School starts at half past eight.|バスで学校へ行きます。/I go to school by bus.|昨日は学校を休みました。/I was absent from school yesterday.
+1206900|私は学生です。/I am a student.|この大学には学生がたくさんいます。/There are many students at this university.|学生のとき、京都に住んでいました。/I lived in Kyoto when I was a student.
+1207240|旅行は楽しかったです。/The trip was fun.|日本語の勉強は楽しいです。/Studying Japanese is fun.|昨日は楽しい一日でした。/Yesterday was a fun day.
+1210360|今日は寒いですね。/It's cold today, isn't it?|寒いですから、窓を閉めてください。/It's cold, so please close the window.|私の国の冬はとても寒いです。/Winter in my country is very cold.
+1213170|漢字は難しいです。/Kanji are difficult.|この漢字の読み方を教えてください。/Please tell me how to read this kanji.|毎晩漢字を練習します。/I practice kanji every night.
+1213400|このケーキは甘いです。/This cake is sweet.|甘いお菓子が好きです。/I like sweet snacks.|このコーヒーは甘くないです。/This coffee is not sweet.
+1218380|危ないですよ。/It's dangerous!|この道は車が多くて危ないです。/This road has many cars and is dangerous.|危ないですから、ここで遊ばないでください。/It's dangerous, so please don't play here.
+1220210|机の上に本があります。/There is a book on the desk.|私の机は古いです。/My desk is old.|机を並べてください。/Please line up the desks.
+1221270|何時に帰りますか。/What time are you going home?|昨日は早く帰りました。/I went home early yesterday.|来年、国へ帰ります。/I'll return to my country next year.
+1223640|毎朝六時に起きます。/I get up at six every morning.|今朝、早く起きました。/I got up early this morning.|日曜日は何時に起きますか。/What time do you get up on Sundays?
+1226440|喫茶店でお茶を飲みました。/I drank tea at a coffee shop.|あの喫茶店は静かです。/That coffee shop is quiet.|駅の近くの喫茶店で会いましょう。/Let's meet at the coffee shop near the station.
+1227500|明日は休みです。/Tomorrow is a day off.|昼の休みは十二時からです。/The lunch break is from twelve.|休みの日に何をしますか。/What do you do on your days off?
+1227560|少し休みましょう。/Let's rest a little.|風邪で学校を休みました。/I was absent from school because of a cold.|疲れましたから、ここで休みたいです。/I'm tired, so I want to rest here.
+1228260|たばこを吸いますか。/Do you smoke?|ここでたばこを吸わないでください。/Please don't smoke here.|父はもうたばこを吸いません。/My father doesn't smoke anymore.
+1231580|牛肉は高いです。/Beef is expensive.|牛肉と豚肉とどちらが好きですか。/Which do you like, beef or pork?|スーパーで牛肉を買いました。/I bought beef at the supermarket.
+1231590|毎朝牛乳を飲みます。/I drink milk every morning.|冷蔵庫に牛乳があります。/There is milk in the refrigerator.|紅茶に牛乳を入れますか。/Do you put milk in your tea?
+1231690|去年日本へ来ました。/I came to Japan last year.|去年の夏は暑かったです。/Last summer was hot.|弟は去年大学生になりました。/My younger brother became a university student last year.
+1236070|今日は風が強いです。/The wind is strong today.|父は体が強いです。/My father has a strong body.|雨が強く降っています。/It's raining hard.
+1236900|道を教えてください。/Please tell me the way.|母は英語を教えています。/My mother teaches English.|友達に日本の歌を教えました。/I taught my friend a Japanese song.
+1237150|教室はどこですか。/Where is the classroom?|教室に学生が十人います。/There are ten students in the classroom.|教室で食べないでください。/Please don't eat in the classroom.
+1237410|橋を渡ります。/I cross the bridge.|この橋は長いですね。/This bridge is long, isn't it?|橋の向こうに公園があります。/There is a park on the other side of the bridge.
+1237680|私の部屋は狭いです。/My room is small.|この道は狭くて危ないです。/This road is narrow and dangerous.|狭い台所ですが、便利です。/It's a small kitchen, but it's convenient.
+1239730|次の角を右に曲がってください。/Please turn right at the next corner.|銀行の前で左に曲がります。/I turn left in front of the bank.|あのバスは駅の前で曲がります。/That bus turns in front of the station.
+1240825|父は銀行に勤めています。/My father works at a bank.|どこに勤めていますか。/Where do you work?|姉は大使館に勤めています。/My older sister works at an embassy.
+1242130|駅は家から近いです。/The station is close to my house.|一番近い病院はどこですか。/Where is the nearest hospital?|学校が近いですから、歩いて行きます。/The school is close, so I walk there.
+1242160|この近くに郵便局はありますか。/Is there a post office near here?|家の近くに池があります。/There is a pond near my house.|大学の近くに住んでいます。/I live near the university.
+1243320|今日は金曜日です。/Today is Friday.|金曜日の晩、友達と飲みに行きます。/I'm going out for drinks with friends on Friday night.|テストは来週の金曜日です。/The test is next Friday.
+1243490|銀行は三時までです。/The bank is open until three.|銀行でお金を出しました。/I took out money at the bank.|銀行の隣に花屋があります。/There is a flower shop next to the bank.
+1243600|りんごが九つあります。/There are nine apples.|卵を九つ買いました。/I bought nine eggs.|息子は九つです。/My son is nine years old.
+1245290|空が青いです。/The sky is blue.|鳥が空を飛んでいます。/Birds are flying in the sky.|今晩の空はとてもきれいです。/The sky is very beautiful tonight.
+1246700|新しい靴を買いました。/I bought new shoes.|ここで靴を脱いでください。/Please take off your shoes here.|この靴は小さくて、足が痛いです。/These shoes are small, and my feet hurt.
+1246740|靴下をはきます。/I put on socks.|この靴下は暖かいです。/These socks are warm.|白い靴下はどこですか。/Where are the white socks?
+1249900|兄は大学生です。/My older brother is a university student.|私の兄は背が高いです。/My older brother is tall.|兄と一緒にテニスをします。/I play tennis with my older brother.
+1249960|兄弟がいますか。/Do you have any siblings?|私は三人兄弟です。/I am one of three siblings.|兄弟でよくサッカーをします。/My brothers and I often play soccer.
+1252330|あの警官に聞きましょう。/Let's ask that police officer.|交番に警官がいます。/There is a police officer in the police box.|警官は道を教えてくれました。/The police officer told me the way.
+1252560|この鞄は軽いです。/This bag is light.|もっと軽いカメラが欲しいです。/I want a lighter camera.|この荷物は軽いですから、大丈夫です。/This luggage is light, so it's okay.
+1254760|いいえ、結構です。/No, thank you.|今日はもう帰って結構です。/You may go home now for today.|結構なお菓子ですね。/These are wonderful sweets.
+1254790|結婚していますか。/Are you married?|来月、兄が結婚します。/My older brother is getting married next month.|二人は結婚して、京都に住んでいます。/The two are married and live in Kyoto.
+1255890|今日は月曜日です。/Today is Monday.|月曜日から金曜日まで働きます。/I work from Monday to Friday.|月曜日の朝はいつも忙しいです。/I'm always busy on Monday mornings.
+1257240|猫が嫌いです。/I dislike cats.|嫌いな食べ物は何ですか。/What food do you dislike?|肉は好きですが、魚は嫌いです。/I like meat, but I dislike fish.
+1257540|あの建物は何ですか。/What is that building?|これは古い建物です。/This is an old building.|駅の前に高い建物があります。/There is a tall building in front of the station.
+1258330|大きい犬ですね。/That's a big dog.|犬が好きですか。/Do you like dogs?|毎朝、犬と散歩をします。/I take a walk with my dog every morning.
+1259210|それを見せてください。/Please show me that.|友達に写真を見せました。/I showed my friend a photo.|先生に宿題を見せます。/I show my homework to the teacher.
+1259290|テレビを見ます。/I watch TV.|この写真を見てください。/Please look at this photo.|昨日、公園で鳥を見ました。/I saw birds in the park yesterday.
+1260490|鍵がありません。/I don't have the key.|出かける前に鍵をかけます。/I lock the door before going out.|これは部屋の鍵です。/This is the room key.
+1260720|お元気ですか。/How are you?|子供たちはいつも元気です。/The children are always lively.|早く元気になってください。/Please get well soon.
+1263400|玄関で靴を脱ぎます。/I take off my shoes at the entrance.|玄関に誰かいますよ。/There's someone at the front door.|玄関の電気をつけてください。/Please turn on the entrance light.
+1264540|この言葉を知っていますか。/Do you know this word?|新しい言葉を覚えます。/I memorize new words.|日本の言葉は面白いですね。/The Japanese language is interesting, isn't it?
+1265070|この寺はとても古いです。/This temple is very old.|古い本を売ります。/I sell old books.|父の車は古いですが、丈夫です。/My father's car is old, but it's sturdy.
+1266440|タクシーを呼んでください。/Please call a taxi.|先生が名前を呼びました。/The teacher called my name.|友達を家に呼びます。/I invite a friend to my house.
+1266970|戸を閉めてください。/Please close the door.|戸が開いています。/The door is open.|風が強いですから、戸を開けないでください。/The wind is strong, so please don't open the door.
+1268060|五時に起きました。/I got up at five.|クラスに外国人が五人います。/There are five foreigners in the class.|五月に日本へ行きます。/I'm going to Japan in May.
+1268070|みかんを五つください。/Five mandarin oranges, please.|椅子が五つあります。/There are five chairs.|娘は今年五つになりました。/My daughter turned five this year.
+1268990|午後は暇ですか。/Are you free in the afternoon?|午後三時に会いましょう。/Let's meet at 3 p.m.|明日の午後、図書館へ行きます。/I'm going to the library tomorrow afternoon.
+1269060|授業は午前だけです。/Class is only in the morning.|午前八時に家を出ます。/I leave home at 8 a.m.|日曜日の午前は洗濯をします。/I do laundry on Sunday mornings.
+1269320|仕事の後で、ビールを飲みます。/I drink beer after work.|後で電話します。/I'll call you later.|ご飯を食べた後で、散歩をします。/After eating, I take a walk.
+1269410|私の後ろに座ってください。/Please sit behind me.|銀行の後ろに公園があります。/There is a park behind the bank.|後ろに誰かいますか。/Is there someone behind you?
+1270590|ご飯を食べましたか。/Have you eaten?|ご飯とパンとどちらがいいですか。/Which would you like, rice or bread?|母はご飯を作っています。/My mother is making a meal.
+1272500|交番はどこですか。/Where is the police box?|交番で道を聞きました。/I asked the way at the police box.|交番は駅の横にあります。/The police box is next to the station.
+1273270|公園を散歩します。/I take a walk in the park.|公園で子供が遊んでいます。/Children are playing in the park.|この公園は広くてきれいです。/This park is big and beautiful.
+1275320|この辞書は厚いです。/This dictionary is thick.|寒いですから、厚い服を着ます。/It's cold, so I wear thick clothes.|厚い肉を食べたいです。/I want to eat a thick piece of meat.
+1275640|口を開けてください。/Please open your mouth.|妹は口が小さいです。/My younger sister has a small mouth.|口にたくさん入れないでください。/Please don't put a lot in your mouth.
+1277140|向こうに海が見えます。/You can see the sea over there.|交番は道の向こうです。/The police box is across the road.|向こうの椅子に座りましょう。/Let's sit on the chairs over there.
+1277450|魚が好きです。/I like fish.|何が一番好きですか。/What do you like best?|好きな歌を歌ってください。/Please sing a song you like.
+1278410|この部屋は広いですね。/This room is spacious, isn't it?|広い庭が欲しいです。/I want a big garden.|大学の図書館は広くて静かです。/The university library is spacious and quiet.
+1280770|紅茶をください。/Black tea, please.|紅茶に砂糖を入れます。/I put sugar in my tea.|コーヒーより紅茶のほうが好きです。/I like black tea more than coffee.
+1282790|昨日、雪が降りました。/It snowed yesterday.|雨が降っていますか。/Is it raining?|六月は雨がたくさん[降:ふ]ります。/It rains a lot in June.
+1283190|あの山は高いです。/That mountain is high.|この時計はとても高いです。/This watch is very expensive.|兄は私より背が高いです。/My older brother is taller than me.
+1287410|黒が好きです。/I like black.|黒の靴をはいています。/I'm wearing black shoes.|赤と黒とどちらがいいですか。/Which is better, red or black?
+1287420|黒い猫がいます。/There is a black cat.|あの黒い鞄は私のです。/That black bag is mine.|父は黒い背広を着ています。/My father is wearing a black suit.
+1288850|今、何時ですか。/What time is it now?|今、ご飯を食べています。/I'm eating now.|田中さんは今どこにいますか。/Where is Tanaka now?
+1289100|今月はとても忙しいです。/I'm very busy this month.|今月の五日に旅行に行きます。/I'm going on a trip on the fifth of this month.|今月、本を四冊読みました。/I read four books this month.
+1289220|今週は暇です。/I'm free this week.|今週の土曜日に会いましょう。/Let's meet this Saturday.|今週は雨が多いですね。/It's rained a lot this week, hasn't it?
+1289470|今晩、何を食べますか。/What will you eat tonight?|今晩は早く寝ます。/I'll go to bed early tonight.|今晩、電話してください。/Please call me tonight.
+1289590|お金がなくて困っています。/I'm in trouble because I have no money.|道がわからなくて困りました。/I didn't know the way and was in trouble.|それは困りますね。/That's a problem, isn't it?
+1290800|左に曲がります。/I turn left.|左の手に時計をしています。/I wear a watch on my left hand.|本屋は駅の左にあります。/The bookstore is to the left of the station.
+1291330|雨ですから、傘を差します。/It's raining, so I put up my umbrella.|傘を差して歩きます。/I walk with an umbrella up.|あの人は赤い傘を差しています。/That person is holding a red umbrella.
+1291600|砂糖を入れますか。/Do you take sugar?|砂糖はとても甘いです。/Sugar is very sweet.|コーヒーに砂糖を入れないでください。/Please don't put sugar in my coffee.
+1291800|どうぞ座ってください。/Please sit down.|ここに座ってもいいですか。/May I sit here?|母は椅子に座って本を読んでいます。/My mother is sitting in a chair reading a book.
+1293660|再来年、大学に入ります。/I'll enter university the year after next.|妹は再来年、結婚します。/My younger sister will get married the year after next.|再来年までここに住みます。/I'll live here until the year after next.
+1295510|この道は細いです。/This road is narrow.|姉は足が細いです。/My older sister has slim legs.|細い鉛筆で書きました。/I wrote with a thin pencil.
+1296970|財布がありません。/I don't have my wallet.|新しい財布が欲しいです。/I want a new wallet.|財布にお金を入れます。/I put money in my wallet.
+1297210|春に花が咲きます。/Flowers bloom in spring.|庭に白い花が咲いています。/White flowers are blooming in the garden.|この花はいつ咲きますか。/When does this flower bloom?
+1297960|日本語で作文を書きます。/I write a composition in Japanese.|作文の宿題があります。/I have composition homework.|私は夏休みの作文を書きました。/I wrote a composition about summer vacation.
+1298790|写真を撮りましょう。/Let's take a photo.|ここで写真を撮らないでください。/Please don't take photos here.|旅行でたくさん写真を撮りました。/I took many photos on my trip.
+1299400|雑誌を読んでいます。/I'm reading a magazine.|この雑誌は面白いですよ。/This magazine is interesting.|本屋で雑誌を二冊買いました。/I bought two magazines at the bookstore.
+1299740|りんごを三つください。/Three apples, please.|箱が三つあります。/There are three boxes.|弟は今年三つになります。/My younger brother will turn three this year.
+1301940|傘がありません。/I don't have an umbrella.|傘を忘れないでください。/Please don't forget your umbrella.|友達に傘を貸しました。/I lent my friend an umbrella.
+1302680|あの山はきれいですね。/That mountain is beautiful, isn't it?|夏休みに山に登りたいです。/I want to climb a mountain during summer vacation.|町の北に高い山があります。/There is a high mountain to the north of the town.
+1303620|毎朝散歩をします。/I take a walk every morning.|犬と散歩に行きます。/I go for a walk with my dog.|天気がいいですから、散歩しませんか。/The weather is nice, so shall we take a walk?
+1304970|仕事は何ですか。/What is your job?|今日は仕事が休みです。/I'm off work today.|父の仕事は忙しいです。/My father's job is busy.
+1305990|箸を使って食べます。/I eat using chopsticks.|この辞書を使ってください。/Please use this dictionary.|毎日パソコンを使います。/I use a computer every day.
+1307040|りんごを四つ買いました。/I bought four apples.|部屋が四つあります。/There are four rooms.|娘は来月四つになります。/My daughter will turn four next month.
+1307500|学校は九時に始まります。/School starts at nine.|映画はもう始まりましたか。/Has the movie started yet?|来週から夏休みが始まります。/Summer vacation starts next week.
+1307630|姉は医者です。/My older sister is a doctor.|姉と同じ部屋で寝ます。/I sleep in the same room as my older sister.|私の姉は歌が上手です。/My older sister is good at singing.
+1307850|子供が三人います。/I have three children.|子供は早く寝てください。/Children, please go to bed early.|子供のとき、野菜が嫌いでした。/When I was a child, I disliked vegetables.
+1310620|電車が止まりました。/The train stopped.|このバスは病院の前で止まります。/This bus stops in front of the hospital.|時計が止まっています。/The clock has stopped.
+1310730|犬が死にました。/The dog died.|池の魚が死にました。/The fish in the pond died.|人は水がないと死にます。/People die without water.
+1311110|私は田中です。/I am Tanaka.|これは私の本です。/This is my book.|私も行きたいです。/I want to go too.
+1311530|=0|この紙はとても薄いです。/This paper is very thin.|紙に名前を書いてください。/Please write your name on the paper.
+1313000|歯が痛いです。/My tooth hurts.|寝る前に歯を磨きます。/I brush my teeth before going to bed.|子供の歯は白くてきれいです。/The child's teeth are white and clean.
+1315140|字引で言葉を引きます。/I look up words in a dictionary.|この字引は古いです。/This dictionary is old.|字引を貸してください。/Please lend me your dictionary.
+1315720|傘を持っていますか。/Do you have an umbrella?|荷物を持ちましょうか。/Shall I carry your luggage?|兄は車を持っています。/My older brother has a car.
+1315920|時間がありません。/I don't have time.|学校まで一時間かかります。/It takes one hour to get to school.|昨日は八時間寝ました。/I slept for eight hours yesterday.
+1316140|時計を見てください。/Please look at the clock.|この時計はとても安いです。/This watch is very cheap.|父に時計をもらいました。/I got a watch from my father.
+1316380|次の駅で降ります。/I get off at the next station.|次の電車は何時ですか。/What time is the next train?|次は私が読みます。/I'll read next.
+1317170|耳が痛いです。/My ear hurts.|この犬は耳が大きいです。/This dog has big ears.|おばあさんは耳が少し悪いです。/My grandmother's hearing is a little bad.
+1318290|自転車で学校へ行きます。/I go to school by bicycle.|自転車に乗りましょう。/Let's ride bicycles.|この自転車は姉のです。/This bicycle is my older sister's.
+1318400|父の自動車は新しいです。/My father's car is new.|自動車の会社で働いています。/I work at a car company.|この道は自動車が多いです。/There are many cars on this road.
+1318610|自分の名前を書いてください。/Please write your own name.|自分で料理を作ります。/I cook for myself.|自分の部屋が欲しいです。/I want my own room.
+1318970|辞書を引きます。/I look it up in a dictionary.|この辞書は誰のですか。/Whose dictionary is this?|日本語の辞書を買いました。/I bought a Japanese dictionary.
+1319210|朝七時に起きます。/I get up at seven in the morning.|七月は暑いです。/July is hot.|学生が[七:しち]人います。/There are seven students.
+1319220|卵が七つあります。/There are seven eggs.|みかんを七つ買いました。/I bought seven mandarin oranges.|息子は七つです。/My son is seven years old.
+1320760|質問がありますか。/Do you have any questions?|先生に質問しました。/I asked the teacher a question.|質問の答えがわかりません。/I don't know the answer to the question.
+1321900|これは家族の写真です。/This is a photo of my family.|きれいな写真ですね。/That's a beautiful photo.|友達の写真を撮りました。/I took a photo of my friend.
+1323080|車で行きましょう。/Let's go by car.|あの赤い車は誰のですか。/Whose is that red car?|兄は車の中で待っています。/My older brother is waiting in the car.
+1323560|本を借ります。/I borrow a book.|友達に傘を借りました。/I borrowed an umbrella from a friend.|図書館で辞書を借りました。/I borrowed a dictionary from the library.
+1324300|先生はとても若いです。/The teacher is very young.|私の母は若くて元気です。/My mother is young and energetic.|この町には若い人が多いです。/There are many young people in this town.
+1324520|妹は体が弱いです。/My younger sister is physically weak.|今日は風が弱いですね。/The wind is weak today, isn't it?|この犬は足が弱いです。/This dog has weak legs.
+1326980|その塩を取ってください。/Please pass me that salt.|箱からお菓子を取りました。/I took a sweet from the box.|本棚の本を取ってください。/Please get me the book on the bookshelf.
+1327190|手を洗いましょう。/Let's wash our hands.|手を上げてください。/Please raise your hand.|母の手は温かいです。/My mother's hands are warm.
+1327720|手紙を書きます。/I write a letter.|友達から手紙が来ました。/A letter came from a friend.|母に手紙を出しました。/I sent a letter to my mother.
+1330290|授業は九時からです。/Class starts at nine.|今日の授業は面白かったです。/Today's class was interesting.|授業の後で、図書館へ行きます。/After class, I go to the library.
+1332650|秋は涼しいです。/Autumn is cool.|秋が一番好きです。/I like autumn best.|去年の秋、京都へ行きました。/I went to Kyoto last autumn.

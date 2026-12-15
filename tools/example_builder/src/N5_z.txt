@@ -1,0 +1,94 @@
++1158880|友達と違う服を着ます。/I wear different clothes from my friend.
++1169250|ドアを引くとき、気をつけてください。/Please be careful when you pull the door.
++1169870|コーヒーを飲む時間がありません。/I have no time to drink coffee.
++1174340|私は泳ぐのが好きです。/I like swimming.
++1180470|このボタンを押すと、水が出ます。/When you press this button, water comes out.
++1198180|土曜日に会う人は先生です。/The person I'm meeting on Saturday is my teacher.
++1202450|窓を開けると、涼しいです。/When you open the window, it's cool.
++1206050|漢字を覚えるのは大変です。/Memorizing kanji is hard.
++1221270|家に帰る前に買い物をします。/I go shopping before going home.
++1223640|早く起きるのは体にいいです。/Getting up early is good for your body.
++1227560|土曜日は休む人が多いです。/Many people take Saturdays off.
++1228260|たばこを吸う人は外へ出てください。/People who smoke, please go outside.
++1236900|英語を教える仕事がしたいです。/I want a job teaching English.
++1239730|右に曲がると、駅があります。/Turn right and there is the station.
++1240825|銀行に勤める人は忙しいです。/People who work at banks are busy.
++1259210|写真を見せるのが好きです。/I like showing photos.
++1259290|映画を見る前に、ご飯を食べます。/I eat before watching a movie.
++1266440|友達を呼ぶ前に、部屋を掃除します。/I clean my room before inviting friends.
++1282790|雨が[降:ふ]る日は家にいます。/I stay home on days when it rains.
++1289590|お金がないと困る。/It's a problem if you have no money.
++1291330|雨の日は傘を差す。/I hold up an umbrella on rainy days.
++1291800|座る所がありません。/There's no place to sit.
++1297210|この花は冬に咲く。/This flower blooms in winter.
++1298790|父は写真を撮るのが上手です。/My father is good at taking photos.
++1305990|これは掃除のときに使うものです。/This is something you use when cleaning.
++1307500|映画が始まる前に、飲み物を買います。/I buy a drink before the movie starts.
++1310620|バスが止まるとき、立たないでください。/Please don't stand up when the bus is stopping.
++1310730|死ぬのは嫌です。/I don't want to die.
++1315720|重い荷物を持つのは大変です。/Carrying heavy luggage is hard.
++1323560|本を借りるとき、名前を書きます。/I write my name when borrowing a book.
++1326980|本棚から本を取る。/I take a book from the bookshelf.
++1333070|ピアノを習うのは楽しいです。/Learning the piano is fun.
++1334040|私は東京に住むつもりです。/I plan to live in Tokyo.
++1338180|手紙を出す前に、切手をはります。/I put on a stamp before mailing the letter.
++1338240|家を出る時間は八時です。/The time I leave home is eight o'clock.
++1343950|手紙を書くとき、ペンを使います。/I use a pen when I write letters.
++1350040|電気が消えると、暗いです。/It's dark when the light goes out.
++1350110|電気を消す前に、鍵をかけます。/I lock up before turning off the light.
++1352320|手を上げると、先生が名前を呼びます。/When you raise your hand, the teacher calls your name.
++1352570|階段を上るのは疲れます。/Going up stairs is tiring.
++1355120|バスに乗る人は並んでください。/People taking the bus, please line up.
++1358280|食べる前に、手を洗います。/I wash my hands before eating.
++1360010|寝る前に歯を磨きます。/I brush my teeth before going to bed.
++1370760|風が吹くと、寒いです。/It's cold when the wind blows.
++1378690|来月、子供が生まれる。/A baby will be born next month.
++1384830|紙を切るとき、これを使います。/I use this when cutting paper.
++1390930|車を洗うのは父の仕事です。/Washing the car is my father's job.
++1402540|走るのが好きですか。/Do you like running?
++1410590|友達を待つ時間は長いです。/Time spent waiting for a friend feels long.
++1411160|友達に本を貸す。/I lend a book to a friend.
++1416400|靴を脱ぐ所はどこですか。/Where is the place to take off shoes?
++1419370|ピアノを弾くのは楽しいです。/Playing the piano is fun.
++1420470|新しい言葉を知るのは楽しいです。/Learning new words is fun.
++1421850|椅子を置く所がありません。/There's no place to put a chair.
++1422970|駅に着く前に、電話をかけます。/I'll call before I arrive at the station.
++1423000|寒いときは、上着を着る。/When it's cold, I wear a jacket.
++1427900|切手を張る所はここです。/This is the place to put the stamp.
++1429700|鳥が飛ぶのを見ました。/I saw a bird fly.
++1436560|店が閉まる前に行きましょう。/Let's go before the store closes.
++1436570|仕事のとき、ネクタイを締める。/I wear a tie for work.
++1444610|母に渡すものがあります。/I have something to give my mother.
++1444680|道を渡るとき、車を見てください。/When you cross the road, please watch for cars.
++1449540|質問に答えるのは難しいです。/Answering questions is difficult.
++1451150|ここで働く人は多いです。/Many people work here.
++1456360|本を読むのが好きです。/I like reading books.
++1465590|お風呂に入る前に、水を飲みます。/I drink water before taking a bath.
++1465610|冷蔵庫に入れるものを買います。/I buy things to put in the refrigerator.
++1473740|パンを買う店はどこですか。/Where is the store where you buy bread?
++1473950|切手を売る店は近いです。/The store that sells stamps is nearby.
++1483740|たくさん歩くと疲れる。/I get tired when I walk a lot.
++1508380|バスに乗るとき、並ぶ。/I line up when getting on the bus.
++1508390|本を並べるのは大変です。/Arranging the books is hard work.
++1508590|窓を閉めるのを忘れました。/I forgot to close the window.
++1512130|明日、本を返すつもりです。/I plan to return the book tomorrow.
++1514320|歩くのは体にいいです。/Walking is good for your body.
++1519210|よく鍵を忘れる人です。/They are a person who often forgets their keys.
++1523940|歯を磨くとき、水を出します。/I turn on the water when I brush my teeth.
++1532870|朝、鳥が鳴くと、起きます。/I get up when the birds sing in the morning.
++1542160|公園は子供が遊ぶ所です。/A park is a place where children play.
++1547450|寝る前にシャワーを浴びる。/I take a shower before going to bed.
++1547720|友達が来る前に掃除します。/I clean before my friend comes.
++1548370|先生に頼むのは難しいです。/It is hard to ask the teacher for favors.
++1562350|日本語を話すのは楽しいです。/Speaking Japanese is fun.
++1578850|海へ行くのが好きです。/I like going to the sea.
++1586270|店が開くまで待ちましょう。/Let's wait until the store opens.
++1587040|先生が言うことを聞きます。/I listen to what the teacher says.
++1588120|歌うのが好きです。/I like singing.
++1589500|バスを降りるとき、お金を出します。/I pay when getting off the bus.
++1589600|授業が終わる時間は三時です。/The time class ends is three o'clock.
++1591110|音楽を聞くのが好きです。/I like listening to music.
++1597040|ここに立つ人は先生です。/The person who stands here is the teacher.
++1597890|母はケーキを作るのが上手です。/My mother is good at making cakes.
++1598550|出かける前に、電気を消します。/I turn off the lights before going out.
++1606560|これが分かる人はいますか。/Does anyone understand this?

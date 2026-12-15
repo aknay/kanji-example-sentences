@@ -2,7 +2,8 @@ import pytest
 import yaml
 
 from assets.get_example_sentences_file_path import get_n4_part_file_path, get_n5_part_file_path, \
-    get_n3_part_two_file_path, get_n3_part_one_file_path
+    get_n3_part_two_file_path, get_n3_part_one_file_path, get_n2_part_one_file_path, get_n2_part_two_file_path, \
+    get_n1_part_one_file_path, get_n1_part_two_file_path, get_n1_part_three_file_path
 from utils.utils import has_empty_ruby_rt_tag, is_valid_ruby
 
 
@@ -18,7 +19,12 @@ TEST_FILES = [
     get_n4_part_file_path(),
     get_n5_part_file_path(),
     get_n3_part_one_file_path(),
-    get_n3_part_two_file_path()
+    get_n3_part_two_file_path(),
+    get_n2_part_one_file_path(),
+    get_n2_part_two_file_path(),
+    get_n1_part_one_file_path(),
+    get_n1_part_two_file_path(),
+    get_n1_part_three_file_path(),
 
 ]
 

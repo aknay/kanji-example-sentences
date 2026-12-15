@@ -1,0 +1,169 @@
+1467710|昨日から熱があります。/I've had a fever since yesterday.|熱が高いので、会社を休みます。/I have a high fever, so I'm taking the day off.|薬を飲んだら、熱が下がりました。/My fever went down when I took medicine.
+1472270|お手紙を拝見しました。/I read your letter.|切符を拝見します。/May I see your ticket?|先生の絵を拝見してもよろしいですか。/May I look at your painting, Professor?
+1472800|背中が痛いです。/My back hurts.|父の背中を洗ってあげました。/I washed my father's back.|誰かに背中を押されました。/Someone pushed me in the back.
+1473230|この店の客は去年の二倍になりました。/This store's customers doubled from last year.|あの車の値段はこれの三倍です。/That car costs three times as much as this one.|人の[倍:ばい]働いて、お金を貯めました。/I worked twice as hard as others and saved money.
+1474850|今晩はホテルに泊まります。/I'm staying at a hotel tonight.|友達の家に泊まりました。/I stayed at my friend's house.|駅の近くに泊まったほうが便利です。/It's more convenient to stay near the station.
+1476430|彼は今日来る筈です。/He should be coming today.|鍵は机の上にある筈です。/The key should be on the desk.|昨日送ったので、もう着いた筈です。/I sent it yesterday, so it should have arrived by now.
+1477170|日本語の発音は難しいですか。/Is Japanese pronunciation difficult?|先生の発音をよく聞いてください。/Please listen carefully to the teacher's pronunciation.|彼女は英語の発音がとてもきれいです。/Her English pronunciation is very good.
+1477950|髪を短く切りました。/I cut my hair short.|彼女の髪は長くて黒いです。/Her hair is long and black.|髪を洗ってから寝ます。/I go to bed after washing my hair.
+1480670|両親は結婚に反対しています。/My parents are against the marriage.|反対の意見がありますか。/Are there any opposing opinions?|駅の反対側に銀行があります。/There's a bank on the opposite side of the station.
+1482340|どんな番組をよく見ますか。/What kind of programs do you often watch?|この番組は子供に人気があります。/This program is popular with children.|料理の番組を見て、作ってみました。/I watched a cooking show and tried making it.
+1483070|彼は私の友達です。/He is my friend.|彼が書いた小説を読みました。/I read a novel he wrote.|彼は明日来られないと言っていました。/He said he can't come tomorrow.
+1483150|彼女は看護師です。/She is a nurse.|彼女に花をあげようと思います。/I think I'll give her flowers.|兄の彼女はとても優しい人です。/My older brother's girlfriend is a very kind person.
+1483190|友達が国へ帰って、悲しいです。/I'm sad because my friend went back home.|悲しい話を聞いて、泣きました。/I heard a sad story and cried.|彼女は悲しそうな顔をしています。/She has a sad look on her face.
+1483540|二つの店の値段を比べました。/I compared the prices at the two stores.|去年と比べると、今年は暑いです。/Compared to last year, this year is hot.|兄と背を比べました。/I compared heights with my older brother.
+1484930|この問題は非常に難しいです。/This problem is extremely difficult.|非常に大きな地震がありました。/There was a very big earthquake.|この薬は風邪に非常によく効きます。/This medicine works extremely well on colds.
+1485520|飛行場に飛行機が並んでいます。/Planes are lined up at the airfield.|飛行場は町から遠いです。/The airfield is far from the town.|古い飛行場は公園になりました。/The old airfield became a park.
+1486360|美しい花が咲いています。/Beautiful flowers are blooming.|山の景色はとても美しいです。/The mountain scenery is very beautiful.|彼女は美しい声で歌いました。/She sang in a beautiful voice.
+1486460|美術館で有名な絵を見ました。/I saw a famous painting at the art museum.|美術館の中で写真を撮ってはいけません。/You must not take photos in the art museum.|雨の日は美術館に行くのが好きです。/I like going to art museums on rainy days.
+1487400|宿題を必ず出してください。/Please be sure to turn in your homework.|約束は必ず守ります。/I always keep my promises.|寝る前に必ず歯を磨きます。/I always brush my teeth before bed.
+1487660|旅行にはパスポートが必要です。/You need a passport for the trip.|必要な物を紙に書きました。/I wrote down the necessary things on paper.|急ぐ必要はありません。/There's no need to hurry.
+1489340|紙の[表:おもて]に名前を書いてください。/Please write your name on the front of the paper.|[表:おもて]と裏を間違えました。/I got the front and back mixed up.|子供たちが[表:おもて]で遊んでいます。/The children are playing out front.
+1490670|この店は品物が多いです。/This store has many goods.|品物を見てから、買うことにします。/I'll buy it after seeing the item.|お客さんに品物を届けました。/I delivered the goods to the customer.
+1494860|駅が遠くて不便です。/The station is far, so it's inconvenient.|田舎は不便ですが、静かです。/The countryside is inconvenient but quiet.|車がないと、とても不便です。/It's very inconvenient without a car.
+1495740|シャツにコーヒーが付いています。/There's coffee on your shirt.|この部屋にはお風呂が付いています。/This room comes with a bath.|靴に付いた土を落としました。/I got the dirt off my shoes.
+1496480|夫は医者です。/My husband is a doctor.|夫と子供と旅行に行きました。/I went on a trip with my husband and child.|夫は毎晩帰りが遅いです。/My husband comes home late every night.
+1496890|布団で寝ます。/I sleep on a futon.|朝起きたら、布団を片付けます。/When I get up in the morning, I put away the futon.|天気がいいので、布団を干しました。/The weather was good, so I aired out the futon.
+1497190|普通は七時に起きます。/I usually get up at seven.|この切符は普通の電車に使えます。/This ticket can be used on ordinary trains.|日本では家で靴を脱ぐのが普通です。/In Japan, it's normal to take off your shoes at home.
+1497980|試合に負けてしまいました。/We lost the game.|負けても、泣いてはいけません。/You mustn't cry even if you lose.|今度は負けないように練習します。/I'll practice so I don't lose next time.
+1499460|部長は会議に出ています。/The department manager is in a meeting.|部長に電話を頼まれました。/The manager asked me to make a call.|田中さんが新しい部長になりました。/Tanaka became the new department manager.
+1500800|家で今日の授業を復習します。/I review today's class at home.|復習しないと、すぐ忘れます。/If you don't review, you'll soon forget.|試験の前に漢字を復習しておきました。/I reviewed kanji before the exam.
+1501350|この問題は複雑です。/This problem is complicated.|複雑な気持ちになりました。/I had mixed feelings.|駅の中が複雑で、出口が分かりません。/The station is so complex that I can't find the exit.
+1501620|お金を払ってください。/Please pay the money.|昼ご飯は先輩が払ってくれました。/My senior paid for lunch.|電気代を払うのを忘れていました。/I had forgotten to pay the electric bill.
+1501660|お湯を沸かします。/I'll boil some water.|お風呂を沸かしておきました。/I've heated the bath.|お茶を入れるために水を沸かしました。/I boiled water to make tea.
+1505120|日本の文化を勉強したいです。/I want to study Japanese culture.|国によって文化が違います。/Culture differs from country to country.|お茶の文化に興味を持っています。/I'm interested in tea culture.
+1505190|大学で日本文学を研究しています。/I'm researching Japanese literature at university.|彼女は文学が好きで、小説をよく読みます。/She likes literature and often reads novels.|これは世界で有名な文学です。/This is world-famous literature.
+1505600|日本語の文法は難しいです。/Japanese grammar is difficult.|この文法の使い方を教えてください。/Please teach me how to use this grammar.|文法より会話のほうが得意です。/I'm better at conversation than grammar.
+1508750|米を買いに行きます。/I'm going to buy rice.|日本人は昔から米を食べています。/Japanese people have eaten rice since long ago.|お酒は米から作られます。/Sake is made from rice.
+1509290|壁に絵をかけました。/I hung a picture on the wall.|壁の色を変えたいです。/I want to change the color of the wall.|隣の部屋の声が壁から聞こえます。/I can hear voices from the next room through the wall.
+1509430|別の店に行きましょう。/Let's go to a different store.|これとは別に、もう一つください。/Please give me one more, separate from this.|別の日に会うことにしました。/We decided to meet on another day.
+1510640|変な音がします。/There's a strange sound.|この牛乳は味が変です。/This milk tastes strange.|変な夢を見て、起きてしまいました。/I had a strange dream and woke up.
+1510650|予定を変えてもいいですか。/May I change the plan?|髪の色を変えました。/I changed my hair color.|旅行は私の考え方を変えました。/The trip changed my way of thinking.
+1510790|信号が赤に変わりました。/The light changed to red.|電話番号が変わったので、教えます。/My phone number has changed, so I'll tell you.|秋になると、山の色が変わります。/When autumn comes, the color of the mountains changes.
+1511790|机の上を片付けます。/I tidy up the desk.|食事の後、お皿を片付けました。/I cleared the dishes after the meal.|片付けてから、遊びに行きなさい。/Go play after you tidy up.
+1512220|早く返事をください。/Please reply soon.|友達から返事が来ません。/There's no reply from my friend.|名前を呼ばれたら、返事をしてください。/Please answer when your name is called.
+1514960|日が暮れました。/The sun has set.|暮れる前に家に帰りましょう。/Let's go home before it gets dark.|冬は早く日が暮れます。/In winter, it gets dark early.
+1517480|大学で法律を勉強しています。/I study law at university.|法律を守らなければなりません。/You must obey the law.|新しい法律が来年から始まります。/A new law starts next year.
+1518070|先生のお宅を訪ねました。/I visited my teacher's home.|日本へ来たら、ぜひ訪ねてください。/If you come to Japan, please visit me.|昨日、古い友達が訪ねて来ました。/An old friend came to visit me yesterday.
+1518540|祖父は去年亡くなりました。/My grandfather passed away last year.|先生が亡くなったと聞いて、驚きました。/I was shocked to hear that the teacher had passed away.|事故で多くの人が亡くなった。/Many people died in the accident.
+1519230|電車に忘れ物をしました。/I left something on the train.|忘れ物はありませんか。/Have you forgotten anything?|忘れ物を取りに家へ帰りました。/I went home to get something I'd forgotten.
+1520120|父は貿易の会社に勤めています。/My father works for a trading company.|日本はいろいろな国と貿易をしています。/Japan trades with various countries.|この港は貿易で有名になりました。/This port became famous for trade.
+1521400|僕は学生です。/I'm a student.|僕の夢は世界を旅行することです。/My dream is to travel the world.|僕が持ちましょう。/I'll carry it.
+1523400|英語の小説を日本語に翻訳しました。/I translated an English novel into Japanese.|この本は多くの言葉に翻訳されています。/This book has been translated into many languages.|将来、翻訳の仕事がしたいです。/I want to work in translation in the future.
+1526920|弟は漫画ばかり読んでいます。/My younger brother does nothing but read manga.|日本の漫画は世界で人気があります。/Japanese manga is popular around the world.|漫画を読んで、日本語を覚えました。/I learned Japanese by reading manga.
+1526960|このスープは味が薄いです。/This soup has a weak flavor.|味はいかがですか。/How does it taste?|母の料理の味が忘れられません。/I can't forget the taste of my mother's cooking.
+1527040|味噌でスープを作ります。/I make soup with miso.|日本人は味噌をよく使います。/Japanese people often use miso.|この店の味噌ラーメンはおいしいです。/This shop's miso ramen is delicious.
+1529330|とても眠いです。/I'm very sleepy.|眠かったら、寝てもいいですよ。/If you're sleepy, you may go to sleep.|昼ご飯の後は、いつも眠くなります。/I always get sleepy after lunch.
+1529390|赤ちゃんが眠っています。/The baby is sleeping.|昨日は暑くて、よく眠れませんでした。/It was so hot yesterday that I couldn't sleep well.|電車の中で眠ってしまいました。/I fell asleep on the train.
+1529410|昨日、面白い夢を見ました。/I had an interesting dream last night.|私の夢は先生になることです。/My dream is to become a teacher.|夢を持つのはいいことです。/It's good to have dreams.
+1530970|今日中に終わらせるのは無理です。/It's impossible to finish it today.|無理をしないでください。/Please don't overdo it.|一人で運ぶのは無理だと思います。/I think it's impossible to carry it alone.
+1531190|娘は小学生です。/My daughter is an elementary school student.|娘にピアノを習わせています。/I'm having my daughter take piano lessons.|娘が初めて料理を作ってくれました。/My daughter cooked for me for the first time.
+1532910|電話が鳴っています。/The phone is ringing.|ベルが鳴ったら、教室に入ってください。/Please enter the classroom when the bell rings.|映画の途中で電話が鳴り出しました。/A phone started ringing in the middle of the movie.
+1533820|この犬は[毛:け]が長いです。/This dog has long fur.|猫の[毛:け]が服に付きました。/Cat hair got on my clothes.|このセーターは羊の[毛:け]で作られています。/This sweater is made from sheep's wool.
+1534870|木綿のシャツを買いました。/I bought a cotton shirt.|夏は木綿の服が涼しいです。/Cotton clothes are cool in summer.|この布団は木綿でできています。/This futon is made of cotton.
+1535880|すぐに戻ります。/I'll be right back.|席に戻ってください。/Please return to your seat.|忘れ物をして、家に戻りました。/I forgot something and went back home.
+1537980|この辞書はとても役に立ちます。/This dictionary is very useful.|人の役に立つ仕事がしたいです。/I want a job that helps people.|習った日本語が旅行で役に立ちました。/The Japanese I learned was useful on my trip.
+1538130|友達と会う約束をしました。/I made plans to meet a friend.|約束の時間に遅れてしまいました。/I was late for the appointment.|約束を守らない人は嫌いです。/I dislike people who don't keep promises.
+1538440|一緒に踊りましょう。/Let's dance together.|彼女は踊るのが上手です。/She is good at dancing.|音楽を聞くと、踊りたくなります。/When I hear music, I feel like dancing.
+1539040|私の祖母はとても優しいです。/My grandmother is very kind.|優しい声で話してくれました。/They spoke to me in a gentle voice.|動物に優しくしましょう。/Let's be kind to animals.
+1542070|子供の遊びを見ています。/I'm watching the children's games.|今度、家に遊びに来てください。/Please come visit my house sometime.|昔の遊びを祖父に教えてもらいました。/My grandfather taught me games from the old days.
+1543070|明日の授業の予習をします。/I'll prepare for tomorrow's class.|予習しておくと、授業がよく分かります。/If you prepare, you'll understand class well.|忙しくて、予習ができませんでした。/I was busy and couldn't prepare for class.
+1543240|明日の予定は何ですか。/What are your plans for tomorrow?|来月、引っ越す予定です。/I plan to move next month.|予定が変わって、行けなくなりました。/My plans changed, and I can't go now.
+1543750|レストランを予約しました。/I reserved a restaurant.|予約がないと、入れません。/You can't get in without a reservation.|早く予約したほうがいいですよ。/You should book early.
+1545710|地震で家が揺れました。/The house shook in the earthquake.|風で木が揺れています。/The trees are swaying in the wind.|バスが揺れるので、立たないでください。/The bus shakes, so please don't stand.
+1546200|何かご[用:よう]ですか。/Can I help you with something?|[用:よう]がなければ、帰ってもいいです。/If you have nothing to do, you may go home.|父は[用:よう]があって、出かけています。/My father is out on an errand.
+1546220|食事の用意ができました。/The meal is ready.|旅行の用意をしなければなりません。/I have to get ready for the trip.|傘を用意しておいたほうがいいです。/You'd better have an umbrella ready.
+1546300|用事があるので、先に帰ります。/I have something to do, so I'll leave first.|急な用事ができました。/Something urgent came up.|用事が済んだら、すぐ行きます。/I'll go as soon as I finish my errand.
+1546550|秋になると、[葉:は]が赤くなります。/In autumn, the leaves turn red.|木の[葉:は]が落ちました。/Leaves fell from the tree.|この木は冬でも[葉:は]が緑です。/This tree's leaves are green even in winter.
+1546880|日本の踊りを習っています。/I'm learning Japanese dance.|祭りでみんなの踊りを見ました。/I watched everyone's dancing at the festival.|彼女の踊りは本当に美しいです。/Her dancing is truly beautiful.
+1548550|木から葉が落ちます。/Leaves fall from the tree.|財布が道に落ちていました。/A wallet was lying on the street.|試験に落ちて、残念です。/I'm disappointed that I failed the exam.
+1549660|毎日バスを利用しています。/I use the bus every day.|図書館は誰でも利用できます。/Anyone can use the library.|休みを利用して、旅行に行きました。/I took advantage of the holiday to go on a trip.
+1550140|遅れた理由を話してください。/Please tell me why you were late.|彼が怒った理由が分かりません。/I don't know why he got angry.|日本に来た理由は何ですか。/Why did you come to Japan?
+1550190|紙の裏に名前を書いてください。/Please write your name on the back of the paper.|家の裏に小さな川があります。/There's a small river behind the house.|写真の裏に日が書いてあります。/The date is written on the back of the photo.
+1551530|本を立てて並べます。/I stand the books up in a row.|旅行の計画を立てました。/I made travel plans.|大きな音を立てないでください。/Please don't make loud noises.
+1552760|父は今、留守です。/My father is not home now.|留守の間に友達が来ました。/A friend came while I was out.|留守のとき、猫の世話を頼みました。/I asked someone to look after the cat while I was away.
+1553130|古い旅館に泊まりました。/I stayed at an old inn.|この旅館は料理がおいしいです。/The food at this inn is delicious.|海の見える旅館を予約しました。/I booked an inn with a view of the sea.
+1554010|肉と魚、両方好きです。/I like both meat and fish.|両方の手で持ってください。/Please hold it with both hands.|どちらも安いので、両方買いました。/Both were cheap, so I bought both.
+1554820|兄は[力:ちから]が強いです。/My older brother is strong.|みんなで[力:ちから]を合わせましょう。/Let's all work together.|もっと[力:ちから]を入れて押してください。/Please push with more force.
+1555440|家の近くに林があります。/There are woods near my house.|林の中で鳥が鳴いています。/Birds are singing in the woods.|林を通って、湖へ行きました。/I went through the woods to the lake.
+1556370|例えば、どんな料理が好きですか。/For example, what kind of food do you like?|スポーツ、例えばテニスが好きです。/I like sports, such as tennis.|例えば百万円あったら、何を買いますか。/If, say, you had a million yen, what would you buy?
+1556630|ビールが冷えています。/The beer is cold.|夜は冷えるので、上着を着てください。/It gets chilly at night, so please wear a jacket.|体が冷えて、風邪を引きました。/My body got cold and I caught a cold.
+1557290|暑いので、冷房をつけてください。/It's hot, so please turn on the air conditioning.|この部屋は冷房が強すぎます。/The air conditioning in this room is too strong.|私の家には冷房がありません。/My house has no air conditioning.
+1558050|日本の歴史を勉強しています。/I'm studying Japanese history.|この町には長い歴史があります。/This town has a long history.|歴史の本を読むのが好きです。/I like reading history books.
+1559900|着いたら、連絡してください。/Please contact me when you arrive.|彼から連絡がありません。/There's been no word from him.|遅れるときは、会社に連絡します。/When I'm going to be late, I contact the office.
+1562850|重い物を持って、腕が痛いです。/My arms hurt from carrying heavy things.|彼は腕が太いです。/He has thick arms.|母は赤ちゃんを腕に抱きました。/The mother held the baby in her arms.
+1576250|一度日本へ行ったことがあります。/I've been to Japan once.|一度食べてみてください。/Please try it once.|月に一度、家族で食事をします。/Once a month, we have a meal as a family.
+1576900|[音:おと]が聞こえません。/I can't hear the sound.|テレビの[音:おと]が大きすぎます。/The TV is too loud.|隣の部屋から変な[音:おと]がします。/There's a strange noise from the next room.
+1578700|父は車の工場で働いています。/My father works at a car factory.|お菓子の工場を見物しました。/We toured a sweets factory.|この工場では何を作っていますか。/What do they make at this factory?
+1579720|一人で住むのは寂しいです。/Living alone is lonely.|友達が帰って、寂しくなりました。/My friend left, and I got lonely.|寂しいときは、母に電話をかけます。/When I'm lonely, I call my mother.
+1581710|昼間は家にいません。/I'm not home during the day.|昼間は暖かいですが、夜は寒いです。/It's warm in the daytime but cold at night.|赤ちゃんは昼間よく寝ます。/The baby sleeps a lot during the day.
+1582200|学校へ行く途中で先生に会いました。/I met my teacher on the way to school.|途中で雨が降ってきました。/It started raining on the way.|話の途中で電話が鳴りました。/The phone rang in the middle of our talk.
+1584060|プレゼントをきれいな紙で包みました。/I wrapped the present in pretty paper.|これを包んでください。/Please wrap this.|お菓子は一つずつ包んであります。/The sweets are wrapped one by one.
+1588060|受付はどこですか。/Where is the reception?|受付で名前を書いてください。/Please write your name at the reception desk.|受付の人に会議室の場所を聞きました。/I asked the receptionist where the meeting room was.
+1588320|黒板の字をノートに写します。/I copy the words on the blackboard into my notebook.|友達の答えを写してはいけません。/You must not copy your friend's answers.|この地図を紙に写してください。/Please copy this map onto paper.
+1588550|靴の売り場は何階ですか。/What floor is the shoe department on?|切符売り場に人が並んでいます。/People are lined up at the ticket counter.|おもちゃ売り場で子供が泣いています。/A child is crying in the toy department.
+1588730|好きな色を選んでください。/Please choose a color you like.|プレゼントを選ぶのは楽しいです。/Choosing presents is fun.|彼がチームの代表に選ばれました。/He was chosen as the team's representative.
+1589030|母の日に贈り物をしました。/I gave a gift on Mother's Day.|これは友達からの贈り物です。/This is a gift from a friend.|結婚の贈り物を探しています。/I'm looking for a wedding gift.
+1589040|授業に遅れました。/I was late for class.|電車が遅れているそうです。/I hear the train is running late.|遅れないように、早く出かけましょう。/Let's leave early so we won't be late.
+1589060|明日、試験を行います。/We will hold an exam tomorrow.|卒業式は講堂で行われました。/The graduation ceremony was held in the auditorium.|来月、大きな祭りが行われる予定です。/A big festival is planned for next month.
+1589260|財布を落としました。/I dropped my wallet.|コップを落として、割ってしまいました。/I dropped the glass and broke it.|大切な物なので、落とさないでください。/It's valuable, so please don't drop it.
+1589350|明日は雨だと思います。/I think it will rain tomorrow.|来年、日本へ行こうと思っています。/I'm thinking of going to Japan next year.|この本をどう思いますか。/What do you think of this book?
+1589590|夏休みももう終わりです。/Summer vacation is already over.|話を終わりまで聞いてください。/Please listen to the story until the end.|八月の終わりに国へ帰ります。/I'll return to my country at the end of August.
+1590770|父の代わりに私が行きます。/I'll go in place of my father.|砂糖の代わりにこれを使います。/I use this instead of sugar.|彼の代わりの人を探しています。/We're looking for a replacement for him.
+1591150|隣の部屋から歌が聞こえます。/I can hear singing from the next room.|声が小さくて、聞こえません。/Your voice is quiet, and I can't hear you.|駅の近くなので、電車の音が聞こえる。/It's near the station, so I can hear the trains.
+1591420|旅行の日が決まりました。/The date of the trip has been decided.|仕事が決まって、安心しました。/I'm relieved that I've found a job.|会議の場所はまだ決まっていません。/The meeting place hasn't been decided yet.
+1591430|風が気持ちいいです。/The breeze feels good.|人の気持ちを考えてください。/Please think about other people's feelings.|気持ちが悪いので、少し休みます。/I feel sick, so I'll rest a little.
+1592270|首が痛いです。/My neck hurts.|首の長い動物は何ですか。/What animal has a long neck?|寒いので、首にマフラーを巻きました。/It was cold, so I wrapped a scarf around my neck.
+1592500|体の具合はどうですか。/How are you feeling?|具合が悪いので、早く帰ります。/I don't feel well, so I'm going home early.|機械の具合がよくないようです。/The machine doesn't seem to be working well.
+1593410|電車が込んでいます。/The train is crowded.|道が込んでいて、遅れてしまいました。/The roads were crowded, and I was late.|朝のバスはいつも込みます。/The morning bus is always crowded.
+1593480|私は犬が怖いです。/I'm scared of dogs.|昨日、怖い夢を見ました。/I had a scary dream last night.|怖くて、一人で行けません。/I'm too scared to go alone.
+1593570|この話をご存じですか。/Do you know about this?|先生は私の父をご存じです。/The teacher knows my father.|ご存じのように、来週は休みです。/As you know, next week is a holiday.
+1593590|先輩に晩ご飯をご馳走になりました。/My senior treated me to dinner.|今日は私がご馳走します。/Today it's my treat.|テーブルにご馳走が並んでいます。/A feast is laid out on the table.
+1593670|鍵を探しています。/I'm looking for my keys.|新しい仕事を探そうと思います。/I think I'll look for a new job.|いくら探しても、見つかりません。/No matter how much I look, I can't find it.
+1594110|この料理の仕方を教えてください。/Please teach me how to cook this.|電話の仕方が丁寧です。/They're polite on the phone.|雨なら仕方がないですね。/If it's raining, it can't be helped.
+1595270|漢字の辞典を買いました。/I bought a kanji dictionary.|この辞典は説明が丁寧です。/This dictionary has careful explanations.|分からない言葉を辞典で調べます。/I look up words I don't know in a dictionary.
+1596780|台風が来ます。/A typhoon is coming.|台風で電車が止まりました。/The trains stopped because of the typhoon.|台風のときは、外に出ないほうがいいです。/It's better not to go outside during a typhoon.
+1596930|それは確かですか。/Is that certain?|確か、会議は三時からです。/If I'm not mistaken, the meeting is from three.|確かに彼の言うとおりです。/It's certainly as he says.
+1597780|警察が泥棒を捕まえました。/The police caught the thief.|川で魚を捕まえました。/I caught a fish in the river.|逃げた鳥を捕まえてください。/Please catch the bird that escaped.
+1599340|泥棒に入られました。/My house was broken into.|泥棒は窓から入ったようです。/The thief seems to have come in through the window.|泥棒が捕まって、安心しました。/I'm relieved that the thief was caught.
+1599390|早く風邪を治してください。/Please get over your cold soon.|この薬で病気を治します。/We'll cure the illness with this medicine.|歯医者で悪い歯を治してもらいました。/I had a bad tooth fixed at the dentist.
+1599400|風邪が治りました。/My cold is gone.|けががなかなか治りません。/My injury isn't healing easily.|病気が治ったら、旅行したいです。/I want to travel when I've recovered.
+1599800|私の家は二階建てです。/My house has two floors.|二階建てのバスに乗りました。/I rode a double-decker bus.|あの二階建ての建物は旅館です。/That two-story building is an inn.
+1600160|この鞄の値段はいくらですか。/How much is this bag?|野菜の値段が高くなりました。/The price of vegetables has gone up.|値段を比べてから買います。/I buy things after comparing prices.
+1600470|次の駅で乗り換えてください。/Please transfer at the next station.|東京駅で地下鉄に乗り換えます。/I transfer to the subway at Tokyo Station.|乗り換える駅を間違えました。/I transferred at the wrong station.
+1600530|どの乗り物が好きですか。/Which vehicle do you like?|自転車は便利な乗り物です。/A bicycle is a convenient vehicle.|乗り物に乗ると、気分が悪くなります。/I get sick when I ride in vehicles.
+1601650|引き出しに鍵が入っています。/The key is in the drawer.|机の引き出しを開けてください。/Please open the desk drawer.|引き出しの中を片付けました。/I tidied up the inside of the drawer.
+1601660|銀行でお金を引き出しました。/I withdrew money at the bank.|箱から紙を引き出してください。/Please pull the paper out of the box.|カードがないと、お金を引き出せません。/You can't withdraw money without a card.
+1601810|父は髭があります。/My father has a beard.|毎朝、髭をそります。/I shave every morning.|髭の長い男の人が座っています。/A man with a long beard is sitting.
+1602440|外国人の客が増えました。/The number of foreign customers has increased.|仕事が増えて、忙しくなりました。/My work increased and I got busy.|体重が三キロ増えてしまった。/I ended up gaining three kilos.
+1602800|船で島へ行きます。/I go to the island by ship.|大きな船が港に着きました。/A big ship arrived at the port.|船に乗ると、気分が悪くなります。/I feel sick when I ride on a ship.
+1603550|先生に褒められました。/I was praised by the teacher.|子供を褒めることは大切です。/It's important to praise children.|母は私の料理を褒めてくれました。/My mother praised my cooking.
+1604290|池の周りを走ります。/I run around the pond.|家の周りに木を植えました。/I planted trees around the house.|周りの人に迷惑をかけてはいけません。/You must not bother the people around you.
+1604300|地球は太陽の周りを回っています。/The earth goes around the sun.|公園を一周回りました。/I went around the park once.|京都の寺を回って、写真を撮りました。/I went around Kyoto's temples and took photos.
+1604350|部屋の真ん中に机があります。/There's a desk in the middle of the room.|道の真ん中で止まらないでください。/Please don't stop in the middle of the road.|三人兄弟の真ん中です。/I'm the middle of three siblings.
+1604550|財布が見つかりました。/My wallet was found.|いい仕事がなかなか見つかりません。/I can't seem to find a good job.|鍵が見つかったら、連絡します。/I'll contact you if the key is found.
+1604570|安い店を見つけました。/I found a cheap store.|失くした指輪を見つけてくれました。/They found the ring I'd lost.|間違いを見つけたら、教えてください。/Please tell me if you find a mistake.
+1604800|今、駅に向かっています。/I'm heading to the station now.|机に向かって勉強します。/I sit at my desk and study.|船は北に向かって進みました。/The ship headed north.
+1605510|少し痩せましたね。/You've lost a little weight, haven't you?|痩せるために、毎日走っています。/I run every day to lose weight.|痩せた猫が庭にいます。/There's a thin cat in the garden.
+1605630|このパンは柔らかいです。/This bread is soft.|柔らかい布団で寝たいです。/I want to sleep on a soft futon.|肉が柔らかくなるまで煮ます。/Simmer until the meat becomes tender.
+1606590|駅で友達と別れました。/I parted from my friend at the station.|彼女と別れて、とても悲しいです。/I broke up with my girlfriend and I'm very sad.|みんなと別れるのは寂しいです。/It's sad to part from everyone.
+1606680|お湯が沸きました。/The water has boiled.|お風呂が沸いたら、呼んでください。/Please call me when the bath is ready.|お湯が沸くまで、少し待ちましょう。/Let's wait a bit until the water boils.
+1606810|女性の割合が増えています。/The proportion of women is increasing.|三人に一人の割合で合格します。/One in three people passes.|この学校は留学生の割合が高いです。/This school has a high proportion of international students.
+1612770|入学のお祝いをもらいました。/I got a gift for entering school.|友達の結婚のお祝いに行きます。/I'm going to my friend's wedding celebration.|お祝いに何をあげたらいいですか。/What should I give as a congratulatory gift?
+1928100|姉は看護師です。/My older sister is a nurse.|看護師さんが薬をくれました。/The nurse gave me medicine.|看護師になるために勉強しています。/I'm studying to become a nurse.
+2217040|この写真をご覧になりましたか。/Have you seen this photo?|先生は何時にニュースをご覧になりますか。/What time do you watch the news, Professor?|こちらの絵をご覧になってください。/Please take a look at this picture.
+M|1182620|hundred million
+M|1192420|my wife
+M|1250870|scenery; view
+M|1207250|something to look forward to; pleasure
+M|1226630|guest; customer
+M|1228560|sudden; urgent; steep
+M|1242350|neighborhood
+M|1244310|bitter
+M|1245570|airport
+M|1004690|the other day; recently
+M|1165670|one cup; one glass; full
+M|1221520|mind; spirit; feeling
+M|1310670|to stop; to park
+M|1441390|score; point
+M|1551530|to stand (something) up; to make (a plan)

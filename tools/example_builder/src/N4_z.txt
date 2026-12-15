@@ -1,0 +1,103 @@
++1158210|風邪は人から人に移る病気です。/A cold is an illness that passes from person to person.
++1169340|引っ越す前に、部屋を掃除します。/I'll clean my room before moving.
++1172660|荷物を運ぶのを手伝います。/I'll help carry the luggage.
++1179005|服が汚れるから、気をつけて。/Your clothes will get dirty, so be careful.
++1184160|熱が下がるまで、寝ていなさい。/Stay in bed until your fever goes down.
++1184170|音を下げるボタンはどれですか。/Which button turns down the sound?
++1195970|駅を過ぎると、左に銀行があります。/Past the station, there's a bank on the left.
++1199890|古い家を壊すことになりました。/It's been decided to tear down the old house.
++1199900|落とすと壊れるかもしれません。/It may break if you drop it.
++1207270|休みを楽しむ時間がありません。/I have no time to enjoy my days off.
++1208020|このお皿は落とすと割れる。/This plate breaks if you drop it.
++1208640|雪で滑るから、気をつけて。/You'll slip on the snow, so be careful.
++1209240|この犬は知らない人を噛むそうです。/I hear this dog bites strangers.
++1215330|よく間違える漢字を練習します。/I practice the kanji I often get wrong.
++1219680|本屋に寄るつもりです。/I plan to stop by the bookstore.
++1222770|神社は祈る場所です。/A shrine is a place to pray.
++1223660|明日の朝、弟を起こすつもりです。/I plan to wake my younger brother tomorrow morning.
++1228650|まだ早いから、急ぐ必要はない。/It's still early, so there's no need to hurry.
++1229840|赤ちゃんは泣くのが仕事です。/A baby's job is to cry.
++1238680|驚くほど安い値段でした。/The price was surprisingly low.
++1253190|来月、国から両親を迎えるつもりです。/I plan to welcome my parents from home next month.
++1254180|旅行の場所を決めるのは難しいです。/Deciding where to travel is difficult.
++1259140|海が見える部屋に泊まりたいです。/I want to stay in a room with a view of the sea.
++1272820|夜になると、光る虫がいます。/There are insects that glow at night.
++1281020|考える時間をください。/Please give me time to think.
++1282770|雨が[降:ふ]り出す前に帰りましょう。/Let's go home before it starts to rain.
++1291270|先生に差し上げる物を買いました。/I bought something to give my teacher.
++1295070|用事が済むまで待ってください。/Please wait until I finish my errand.
++1302070|明日、参るつもりでございます。/I intend to come tomorrow.
++1304510|大学に残るか、働くか、考えています。/I'm thinking about whether to stay at university or work.
++1307550|仕事を始める前に、お茶を飲みます。/I drink tea before starting work.
++1309260|彼の名前を思い出すのに時間がかかりました。/It took time to recall his name.
++1310670|ここは車を[止:と]める所ではありません。/This is not a place to park cars.
++1314600|子供は親に似るものです。/Children take after their parents.
++1322320|ごみを捨てる日は月曜日です。/The day to take out the trash is Monday.
++1323010|悪いことをしたら、謝るべきです。/You should apologize if you've done something wrong.
++1326830|時計の電池を取り替える必要があります。/The watch's battery needs replacing.
++1328190|友達を手伝うことにしました。/I decided to help my friend.
++1332570|ごみを拾うのはいいことです。/Picking up trash is a good thing.
++1333550|みんなが集まる場所はどこですか。/Where is everyone gathering?
++1346370|先生が召し上がる料理を作ります。/I'll make the food that the teacher will eat.
++1350600|パンを焼くのが好きです。/I like baking bread.
++1351360|笑うと、元気になります。/Laughing cheers you up.
++1352290|値段が上がる前に買っておきます。/I'll buy it before the price goes up.
++1357210|花を飾ると、部屋が明るくなります。/Decorating with flowers brightens the room.
++1362950|私から先生に申し上げるつもりです。/I intend to tell the teacher myself.
++1363090|田中と申す者ですが、社長はいらっしゃいますか。/My name is Tanaka; is the president in?
++1365980|この道を進むと、駅に着きます。/If you go along this road, you'll arrive at the station.
++1369940|道を尋ねる人が多いです。/Many people ask for directions.
++1385910|紙を折ると、鳥の形になります。/When you fold the paper, it takes the shape of a bird.
++1385920|強い風で枝が折れることがあります。/Branches sometimes break in strong winds.
++1402730|手紙を送る前に、住所を確かめます。/I check the address before sending a letter.
++1403040|騒ぐなら、外で騒いでください。/If you're going to be noisy, please do it outside.
++1405790|この雨はいつまで続くのでしょうか。/How long will this rain continue?
++1405800|勉強を続けることが大切です。/It's important to keep studying.
++1408220|夜遅く食べると太るそうです。/I hear you gain weight if you eat late at night.
++1420410|両親に知らせるのを忘れました。/I forgot to tell my parents.
++1429060|言葉の意味を調べるのは楽しいです。/Looking up the meanings of words is fun.
++1432850|学校に通うのに一時間かかります。/It takes an hour to get to school.
++1433030|この道は車がよく通る。/Many cars pass along this road.
++1433680|野菜を漬けるのは祖母が上手です。/My grandmother is good at pickling vegetables.
++1434120|父は魚を釣るのが上手です。/My father is good at catching fish.
++1444270|壁に色を塗る仕事をしています。/My job is painting walls.
++1445690|うそをつくと、母は怒るでしょう。/If you lie, your mother will probably get angry.
++1445790|この木は台風で倒れるかもしれません。/This tree may fall in the typhoon.
++1448440|人の物を盗むのは悪いことです。/Stealing other people's things is wrong.
++1450330|火事のとき、逃げる道を覚えておきましょう。/Let's remember the escape route in case of fire.
++1451210|このおもちゃは電池で動く。/This toy runs on batteries.
++1457210|荷物を届ける仕事をしています。/My job is delivering packages.
++1467620|雨に濡れると、風邪を引きますよ。/If you get wet in the rain, you'll catch a cold.
++1474850|今晩泊まるホテルを探しています。/I'm looking for a hotel to stay at tonight.
++1495740|雨の日は靴に土が付く。/Dirt gets on my shoes on rainy days.
++1497980|次の試合で負けるかもしれません。/We might lose the next game.
++1501660|お湯を沸かすのに五分かかります。/It takes five minutes to boil the water.
++1510650|予定を変えるかもしれません。/I may change my plans.
++1510790|春と秋は天気がよく変わる。/The weather changes often in spring and autumn.
++1511790|部屋を片付けるのは大変です。/Tidying up the room is hard work.
++1518070|明日、先生を訪ねる予定です。/I plan to visit my teacher tomorrow.
++1518540|人が亡くなるのは悲しいことです。/It is sad when someone passes away.
++1529390|眠る前に本を読みます。/I read a book before sleeping.
++1532910|ベルが鳴ると、授業が始まります。/Class begins when the bell rings.
++1535880|母が戻るまで、ここで待ちます。/I'll wait here until my mother returns.
++1548550|秋は木の葉が落ちる季節です。/Autumn is the season when leaves fall.
++1551530|旅行の計画を立てるのは楽しいです。/Making travel plans is fun.
++1584060|プレゼントを包む紙を買いました。/I bought paper to wrap the present.
++1588320|黒板の字を写す時間がありませんでした。/There was no time to copy what was on the blackboard.
++1589040|電車が遅れると、困ります。/It's a problem when the train is late.
++1589060|会議を行う部屋は二階です。/The room where the meeting will be held is on the second floor.
++1589260|スマホを落とすと、壊れますよ。/If you drop your phone, it will break.
++1589350|私はそう思う。/I think so.
++1591420|明日、旅行の日が決まる。/The date of the trip will be decided tomorrow.
++1593410|朝は電車が込むので、早く出ます。/The trains get crowded in the morning, so I leave early.
++1593670|仕事を探すのは大変です。/Looking for a job is hard.
++1597780|魚を捕まえるのは難しいです。/Catching fish is difficult.
++1599390|風邪を治すために、早く寝ます。/I go to bed early to get over my cold.
++1599400|この病気は薬で治ると思います。/I think this illness can be cured with medicine.
++1601660|お金を引き出すのを忘れました。/I forgot to withdraw money.
++1602440|人口が増えると、家が足りなくなります。/When the population increases, there aren't enough houses.
++1604300|目が回るほど忙しいです。/I'm so busy my head is spinning.
++1604550|鍵が見つかるまで、帰れません。/I can't go home until the key is found.
++1604570|いい店を見つけるのは楽しいです。/Finding a good store is fun.
++1604800|駅に向かう途中で雨が[降:ふ]りました。/It rained on the way to the station.
++2217040|先生がご覧になる絵はどれですか。/Which painting will the teacher look at?
